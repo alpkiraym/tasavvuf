@@ -1,0 +1,45 @@
+# Tekkeler, Fütüvvet ve Ahîlik
+> Ribat, tekke, hankâh, dergâh, âsitâne ve zâviye; tekkelerin sosyal hizmetleri ve tekkelerde eğitim; fütüvvet, ahîlik ve ahî birliklerinin iktisadî faydaları.
+
+## Tekkeler ve Zâviyeler
+: Ribat = Hudud boylarında bulunan kale ve hisar türünden, yarı askerî, yarı tasavvufî bir müessesedir. İlk defa 150/767 yılında Hasan Basrî'nin müridlerinden Abdülvâhid b. Zeyd tarafından Abadan'da kurulduğu bilinmektedir.
+: Tekke = Arapça "tekye" kelimesinin galatıdır (c. tekâyâ). Dayanma, dayanacak yer demektir. Câmi ve mescidin dışında tarikat zikir, âyin ve sohbetlerinin yapıldığı binalar hakkında kullanılır.
+: Hankâh = Tekke mânâsına gelen Farsça "hânegâh"tan Arapçaya intikal etmiştir. Hankâhların büyüklerine tekke, küçüklerine zâviye denilirdi.
+: Dergâh = Farsça "kapı eşiği" anlamınadır. Tarîkat mensubu şeyhlerle dervişlerin ikametgâhı olan tekkelere itlak olunurdu.
+: Âsitâne = Farsça eşik ve dergâh demektir. Büyük ve merkezî tekkeler için kullanılan bir tâbirdir. Ayrıca saltanat merkezi (eskiden İstanbul) anlamına da gelir.
+: Zâviye = Tekkenin küçüğüne verilen addır. Şehir ve kasabaların ücrâ yerlerinde olan tekkeler için kullanılan bir kavramdır.
+| Ad | Kökeni | Kullanımı
+| Ribat | — | Hudud boylarında yarı askerî, yarı tasavvufî müessese
+| Tekke | Arapça "tekye" (dayanacak yer) | Zikir, âyin ve sohbet binası
+| Hankâh | Farsça "hânegâh" | Büyüğüne tekke, küçüğüne zâviye denir
+| Dergâh | Farsça "kapı eşiği" | Şeyh ve dervişlerin ikametgâhı
+| Âsitâne | Farsça "eşik, dergâh" | Büyük ve merkezî tekke; saltanat merkezi
+| Zâviye | — | Tekkenin küçüğü; ücrâ yerlerdeki tekke
+- İlk ribat 150/767'de Abdülvâhid b. Zeyd tarafından Abadan'da kuruldu.
+- Tekke Arapça "tekye"nin galatıdır; âsitâne büyük ve merkezî tekke, zâviye tekkenin küçüğüdür.
+
+## Tekkelerin Sosyal Hizmetleri
+- Tekkeler mescid, mektep, istişare yeri, kervansaray, dârü'l-aceze, imaret, haber merkezi, kütüphane, iltica yeri ve vakıf kurucusu olarak hizmet etti.
+
+## Tekkelerde Eğitim
+| Eğitim türü | Aracı
+| Sözlü | Şeyhlerin sohbet ve irşad konuşmaları
+| Yazılı | Pîrlerin eserleri ve şeyhlerin mektupları
+| Tatbikî | Âyinler, toplu zikir ve semâ
+| Hal ile | Şeyhin edeb ve ahlâkıyla örnek olması (üsve-i hasene)
+- Tekkelerde dört türlü eğitim vardı: sözlü, yazılı, tatbikî ve hal ile.
+- Hal ile eğitim, modern eğitimdeki "örnek olma yoluyla eğitim"in en canlı örneğidir; tekkede direkt eğitim yöntemi uygulanmazdı.
+
+## Fütüvvet
+: Fütüvvet = Genellikle başkasını kendisine tercih etmek, engin bir mürüvvete sâhip olmak demektir. Lügatte cesaret, yiğitlik ve mertlik anlamına gelen fütüvvet, tasavvuf çevrelerinde diğergamlık, cömertlik ve şefkati de içine alan bir terim olmuştur.
+- Fütüvvet: başkasını kendine tercih etmek; seyfî kolu Hz. Ali'ye, kavlî kolu Hz. Ebû Bekir'e bağlanır.
+- Fütüvvet ehlinin nizamnameleri fütüvvetnâmelerdir; prensipleri "eline, beline ve diline sahip olmak" diye özetlenir.
+
+## Ahîlik
+| Yoldaki yeri | Tarikatta | Ahîlikte
+| Yolun başında olan | Tâlib, mürid | Yiğit
+| Yolda ilerleyen | Sâlik | Ahî
+| Yolu tamamlayan | Vâsıl | Şeyh
+- "Ahî" Arapça "kardeşim" demektir; Türkçe "akı" (cömert) kelimesinden geldiğini söyleyenler de vardır.
+- Tarikattaki mürid–sâlik–vâsıl, ahîlikte yiğit–ahî–şeyh karşılığındadır; en büyük şeyhe Ahî Baba, kıdvetü'l-fityân denir.
+- Ahîlikte çırak mesleği iyice öğrenmeden dükkân açamaz, üretim ihtiyaca göre yapılırdı.

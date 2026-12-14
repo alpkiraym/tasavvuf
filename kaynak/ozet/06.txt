@@ -1,0 +1,83 @@
+# Tahalluk Kavramları
+> Tasavvuf kavramlarının kullanılma maksadı ve kaynakları; makam, hâl ve vakit; ibadet ve ahlâka dair kavramlar ile seyr u sülûk kavramları.
+
+## Tasavvuf Kavramları
+- Kuşeyrî ve Hucvirî'ye göre kavramlar iki maksatla kullanıldı: zor konuları ehline kolay anlatmak, sırları ehil olmayandan gizlemek.
+
+## Makam, Hâl ve Vakit
+: Makam = Kulun tekrar ede ede kazandığı ve vasıf haline getirdiği âdâb ve ahlâktır. Makam denilen âdâb ve ahlâk; istek, arayış, sıkıntılara göğüs germe ve çalışarak elde edilir. Makam çalışarak elde edildiği için kesbî, hakkını vererek ve hükümlerini gerçekleştirmek suretiyle ulaşıldığı için kalıcıdır.
+: Hâl = Kulun kasdı ve teşebbüsü olmadan kalblere gelen neş'e ve hüzün, rahatlık ve sıkıntı gibi mânâlardır. Haller Allah'ın lütuf ve ikramıdır, yani vehbîdir. Bu yüzden de makam gibi kalıcı ve daimî değildir.
+: Vakit = Mâzi ile istikbal arasındaki zaman biriminde sûfînin içinde bulunduğu şeydir. Gönül dünya ile meşgul olunca vakit dünyadır. Ukbâ ile meşgul olunca vakit de ukbâ olur. Bir bakıma insana galip olan hal, kişinin vaktidir. Sûfîler "vakit" kavramını "İbnü'l-vakt" şeklinde kullanırlar.
+| | Makam | Hâl
+| Elde edilişi | Çalışarak (kesbî) | Allah'ın lütfu (vehbî)
+| Süresi | Kalıcı | Kalıcı ve daimî değil
+| Sahibi | Mücâhedesiyle kâim | Nefsinde fânî
+- Makam kesbî ve kalıcı, hâl vehbî ve geçicidir.
+- Makamların ilki tevbe, sonuncusu rızadır.
+- İnsana galip olan hal kişinin vaktidir; sûfîler "İbnü'l-vakt" ifadesini kullanır.
+
+## İbadet ve Ahlâka Dair Kavramlar
+: İbâdet = Allah rızasına yönelik her türlü hareket ve davranışı içine alır. (Zâriyât 51/56)
+: Takvâ = Kalbi günahlardan temizlemek demektir. Tâatta takvâdan murad; terk ve sakınmadır.
+: Vera' = Haram ve yasak olan şeylere düşmemek için, şüphelilerden sakınmaktır.
+: Tevbe = Günahtan rücû edip Hakk'a yönelmektir. Genellikle tasavvufî makamların ilki sayılır.
+: İnâbe = Zâhirde tevbe ile düzelmeye başlayan nefs ile birlikte, sırrın da salâha dönmesidir.
+: Zikir = Unutmamak, hatırlamak, zihinde tutmak, yâd etmek, anmak demektir. Tasavvuf erbâbı, âyet ve hadislerin aydınlığında zikri tarikatlarının "üssü'l-esâsı" saymışlardır.
+: Murâkabe = Kulun gönlüne ve iç dünyasındaki duygu ve düşüncelerine Allah Teâlâ'nın muttalî olduğunu bilmesi ve bu sebeple kalbini zikr-i ilâhîden alıkoyacak kötü düşüncelerden arıtmasıdır.
+: İtmi'nân = Kalpte her türlü vesvese, şüphe ve evhâmın yok olduğu, çarpıcı ve derin bir huzur hali demektir.
+: Sıdk = Söz, fiil ve davranışlardaki tutarlılık, iç ve dışın birbirine uygunluğu demektir.
+: İhlâs = İbadet ve davranışları yalnız Allah'a has kılarak yapmak, başka düşüncelerden temizlemektir.
+: Sabır = Nefse haz veren şeylerden uzaklaşmaktır.
+: Tevekkül = Gönlünde Allah'tan başka fail olmadığı inancı taşıyan kulun O'na güvenip dayanmasıdır.
+: Şükür = Nimeti vereni düşünüp nimetini ikrar ve itiraf ile bu ihsanından dolayı O'na hamd etmek ve o nimeti O'nun gösterdiği istikamette kullanmaktır.
+: Rıza = Hükm-i ilâhî karşısında kulun itirazsız boyun eğmesidir.
+: Fakr = Kulun kendinde bir varlık görmemesi, herşeyi Hakk'a irca etmesi, şahsının, amelinin, halinin ve makamının Allah'ın lütfu olduğunu kabul etmesidir.
+: Zühd = Allah'tan başka herşeyi gönülden çıkarmak; değer vermemek; ne varlığa sevinmek, ne de yokluğa üzülmek; Allah ile ganî, Allah ile azîz olmaktır.
+: Kanaat = Çalışıp çabalayarak bütün gayretini sarfettikten sonra, ele geçene razı olmaktır.
+: İstikamet = Tasavvufta genellikle kerâmet ile birlikte kullanılan ve "kuldan beklenenin kerâmet değil, istikamet olduğu" belirtilen bir kavramdır. "İstikamet kalbi Allah'a tahsis etmekle olur."
+| Kavram | Derece sayısı | Dereceler
+| Vera' | 4 | Udûl · sulehâ · müttekıyân · sıddîkıyân
+| İtmi'nân | 3 | Avam · havass · ahassü'l-havass
+| Tevekkül | 3 | Vekile itimad gibi · anneye yönelen çocuk gibi · gassal önünde meyyit gibi
+| Zühd | 3 | Günahları terk · şüpheli ve fuzûlîyi terk · tefekküre mâni olanı terk
+| Fakr (Gazzâlî) | 5 | Fakr, zühd, istiğnâ, kanaat, hırs ilişkisi
+- Vera'ın dört derecesi: vera'-ı udûl, sulehâ, müttekıyân, sıddîkıyân (kifâf-ı nefs).
+- Tevbenin üç esası: pişmanlık (mâzi), günahtan sıyrılmak (hal), dönmemeye azim (istikbal).
+- İnâbe: zâhirde tevbe ile düzelen nefisle birlikte sırrın da salâha dönmesi.
+- Sûfîler zikri tarikatlarının "üssü'l-esâsı" sayar.
+- Ahassü'l-havassın itmi'nânı itmi'nândan doymaktır.
+- Tevekkülün en ileri derecesi kulun kendini gassal önünde meyyit gibi Allah'a teslim etmesidir.
+- Rızanın iki boyutu: kulun Allah'tan, Allah'ın kuldan razı olması.
+- "Kuldan beklenen kerâmet değil, istikamettir."
+
+## Seyr u Sülûk Kavramları
+: Seyr u Sülûk = Tasavvuf ve tarîkata giren kimsenin manevî makamlarını tamamlayıncaya kadar geçirdiği safahata verilen isimdir. Seyrin evveli sülûk, nihayeti ise vusûldür.
+: Şeyh-Mürşid = Tasavvuf ıstılahında "tarîkat pîri, mürşid ve üstad" mânâsınadır.
+: Mürid = İradesini Hakk'ın ve şeyhinin iradesine teslim etmiş kimse demektir.
+: Bey'at = Tâlib denilen mürid adayının şeyhe ve onun vereceği emirlere bağlı kalacağına söz vermesi demektir.
+: Semâ = Şiir ve ilâhî dinlemek ve bu dinleme sırasında vecde gelip kendini tutamayarak sağa-sola bir takım hareketler yapmaktır.
+: Âyin = Âdet, usûl ve merasim anlamına olup, tasavvufta "icrâ-yı zikrullah" demektir. Topluca yapılan tarikat zikirleri bu adla anılır.
+: Sohbet = Beraber bulunmak, arkadaş ve dost olmak anlamınadır. Sohbette hem sözlü eğitim, irşad ve tebliğ vardır; hem de hal eğitimi, manevî yansıma söz konusudur.
+: Mücâhede = İnsanın nefsinin arzularına, kötü isteklerine ve şeytanın askerlerine karşı direnip savaşmasıdır. Bu savaşın silahı ibadetler, zikir, tesbih ve duadır.
+: Riyâzat = Nefsin ve tenin isteklerini kesmek, asgarîye indirmek ve ona zor gelen şeyleri yaptırmaktır. Az yemek, mideyi doldurmamak ve bu suretle nefsi inceltmektir.
+: Halvet = Tarîkata giren bir müridin muayyen bir zaman sonra şeyhinin emriyle insanlardan uzaklaşarak, tekkelerin çilehâne veya halvethâne denilen özel bir bölümünde inzivâ hayatı yaşaması, kendini Hakk'a vermesidir.
+: Çile = Farsça "çihil" (kırk) kelimesinden alınmış, Arapça "erbaîn" karşılığı olan ve "halvet" anlamına kullanılan tasavvufî bir terimdir. Mürîdin fıtratındaki sivri noktaları törpülemek için yapılan fiilî sabır telkini şeklinde bir alıştırmadır.
+: Celvet = "Halktan uzaklaşıp tenhada Hakk ile başbaşa kalmak" demek olan halvetle karşıt anlamlıdır. Kulun ilâhî sıfatlarla ve güzel huylarla bezenerek halvetten çıkıp halkın arasına karışması demektir.
+: Ârif = Düşünerek, işin sonunu getirerek ve tecrübe ile bilgi sahibi olan demektir. Ârif, marifet ehlidir; marifet ise takva ve sülûk neticesi hâsıl olan bir bilgidir.
+: Velî = Allah'a dost veya Allah için dost olan kişi demektir. a) "Feîl" vezninde ve ism-i meful mânâsında "Allah'ın gözetip koruduğu kimsedir." b) Yine "feîl" kalıbında ism-i fail mânâsında "Allah'a tâat ve ibadet işini uhdesine alan kişi" demektir.
+: Sâlik = Dinde kemalin zirvesine ermeye can atan kimsedir.
+| Kiminle sohbet | Mürid için benzetmesi
+| Şeyh ve mürşid ile | İlaç gibidir
+| İhvan ile | Vücudu besleyen gıda gibidir
+| Fâsık ve günahkarlarla | Mikrop gibidir
+| Kâfir, mülhid ve zındıklarla | Zehir gibidir
+- Seyrin evveli sülûk, nihayeti vusûldür.
+- Şeyhler müridleri meşreblerine göre seyahat, sohbet ve halvet yollarından biriyle irşad eder.
+- Bey'at yerine intisab, mübâyaa, ahid, inâbe, el alma ve ikrar terimleri de kullanılır.
+- Âyin tasavvufta "icrâ-yı zikrullah"tır; toplu tarikat zikirlerinin adıdır.
+- Sohbetin dört derecesi: şeyhle ilaç, ihvanla gıda, fâsıkla mikrop, kâfirle zehir.
+- Mücâhede "cihad-ı ekber"dir; riyâzatın üç esası: kıllet-i taâm, kıllet-i menâm, kıllet-i kelâm.
+- Uzlet genel ve süresiz, halvet özel ve sürelidir; çile Farsça "çihil" (kırk), Arapça "erbaîn"dir.
+- Celvet Nakşbendîlerde "halvet der-encümen": "El karda gönül Yâr'da".
+- Zünnûn'a göre ârifin üç alâmeti vardır; ârifin en önemli sıfatı istikamettir.
+- Velâyet ikidir: velâyet-i âmme ve velâyet-i hâssa.

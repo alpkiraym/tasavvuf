@@ -1,0 +1,82 @@
+# Tahakkuk Kavramları
+> Kalbî ve vicdânî haller (vecd, cezbe, aşk, havf-recâ, kabz-bast, heybet-üns, gaybet-huzur, mahv-isbat, sekr-sahv, fenâ-bekâ, cem'-fark) ile ma'rifet ve bilgi kavramları.
+
+## Vecd, İstiğrak ve Cezbe
+: Vecd = Hakk'ın binbir tecellisini müşahede edebilen kimsenin muhabbet sonucu, içinin ferahlaması ve o halin verdiği zevk ile kendinden geçmesidir.
+: İstiğrak = Sevgiliyi temaşa ederken ilâhî sevginin istilası sebebiyle sâlikin kendinden geçmesi, maddî âlemden habersiz hale gelmesidir.
+: Cezbe = Bir şeyi çekmek, çekiş anlamına gelen cezbe, tasavvufta Hakk'ın kulu kendine çekmesinden meydana gelen bir haldir.
+- Cezbe Allah'ın ihsanıdır, kulun elinde değildir; kulu çalışma ve gayreti olmadan manevî makamlara yükseltir.
+
+## Aşk ve Muhabbet
+: Mecâzî aşk = Geçici sûretlerden birini sevmektir.
+: Hakikî aşk = Mutlak varlığı; yani Allah'ı sevmektir.
+- Şiddetli sevgiye, sarmaşığın sarıldığı yeri istila etmesi gibi kalbi istila ettiği için "aşk" denmiştir.
+
+## Havf ve Recâ, Kabz ve Bast, Heybet ve Üns
+| Çift | Birincisi | İkincisi
+| Havf – Recâ | Hoşa gitmeyen geleceğin kalbe yerleşmesi (korku) | Arzulanan geleceğin kalbe yerleşmesi (ümid)
+| Kabz – Bast | Ceza gerektiren durumun kalpte belirmesiyle daralma | Mükâfât ümidiyle ferahlama
+| Heybet – Üns | Korku ve saygı hislerini birden uyandıran hal | Allah'ın cemâlini düşünerek kalbin ferahlaması
+- Sıralama: havf-recâ → kabz-bast → heybet-üns (her biri bir öncekinin üstündedir).
+
+## Gaybet ve Huzur, Mahv ve İsbat
+: Gaybet = Sâlikin Hakk'tan gelen feyz ve tecellilerin çokluğu ve kuvveti sebebiyle çevresinden ve kendisinden habersiz hale gelmesidir.
+: Huzur = Hakk ile hazır olmaktır.
+
+## Sekr ve Sahv
+: Sekr = Kuvvetli bir tecelli ile kulun kendinden geçip ruhî zevklere dalmasıdır.
+: Sahv = Sekrin zıddıdır; manevî sarhoşluktan ayılmak anlamına geldiği gibi, böyle bir sarhoşluğa düşmeden daima ayık olmak, temkin, huzur ve şuur halinde bulunmaktır.
+- Sekr vecd ehlinin sıfatıdır, bazan gaybetten ileri derecededir; sahv temkin, huzur ve şuur halidir.
+
+## Fenâ ve Bekâ
+: Fenâ-yı zât = Bir kimsenin kendini yok kabul etmesi, kendinde varlık görmemesi, hakiki varlığın Allah olduğunu düşünmesidir.
+: Fenâ-yı sıfat = İnsanın beşerî sıfatlardan sıyrılmasıdır.
+: Fenâ-yı fiil = Kulun fiil ve hareketlerinde adem-i şuûrdur.
+: Fenâ fi'l-ihvân = Tarîkatta ihvan ve kardeşlik sevgisini gönüle yerleştirip ihvanın arzu ve isteklerini kendi arzu ve isteklerinin önünde tutmak, onlarla sevgiyle kaynaşmaktır.
+: Fenâ fi'ş-şeyh = Sâlikin şahsî irade ve arzularını şeyhinin arzu ve iradesinde yok etmesidir.
+: Fenâ fi'r-Rasûl = Sâlikin şeyhinde fenâyı yaşadıktan sonra Hz. Peygamber'in şahsında sevgi ve aşkla erimesi, onun şahsiyetinde fenâ bulmasıdır.
+: Fenâ fillâh = Sâlikin kendi sıfat ve vasıflarından sıyrılıp Allah'ın sıfatlarıyla bezenmesidir.
+- Fenâ kötü sıfatların zâil olması, bekâ iyi sıfatların kalmasıdır.
+- Fenânın çeşitleri: fenâ-yı zât, fenâ-yı sıfat, fenâ-yı fiil.
+- Eğitim sürecine göre sıra: fenâ fi'l-ihvân → fenâ fi'ş-şeyh → fenâ fi'r-Rasûl → fenâ fillâh.
+
+## Cem' ve Fark
+: Cem' = Herşeyi Allah'tan bilerek halkı yok, Hâlık'ı var görme hali. Toplamak, dikkat ve iradeyi bir noktaya teksif etmek demektir.
+- Bir tarife göre mûcize ve kerâmetler cem', yaratıkların fiilleri farktır.
+
+## Ma'rifet, İkan ve Yakîn
+: Ma'rifet = İlhâm sûretiyle Allah, Allah'ın sıfatları, fiilleri, gayb âlemi hakkında elde edilen bilgidir (ma'rifet-i ilâhiyye).
+: İkan = Yakîn sahibi olmak demek olup istidlâl ve akıl yoluyla elde edilen doğru ve kesin bilgi hakkında kullanıldığı gibi, sâliki tam olarak tatmin eden sağlam bilgi mânâsına da gelir.
+: Yakîn = Şüphe ve tereddüde meydan bırakmayan doğru bilgidir. Yakîn müşahede anlamına da gelir.
+: İlme'l-yakîn = Tereddüde mahal vermeyen kesin bilgi.
+: Ayne'l-yakîn = Bir şey hakkında gözle görerek elde edilen kesin bilgi.
+: Hakka'l-yakîn = Bir şey hakkında o şeyi yaşayarak elde edilen kesin bilgi.
+| Yakîn | Bilginin elde edilişi | Karşılığı
+| İlme'l-yakîn | Tereddüde mahal vermeyen kesin bilgi | Şeriat
+| Ayne'l-yakîn | Gözle görerek | Tarikat
+| Hakka'l-yakîn | Yaşayarak | Hakikat ve ma'rifet
+- Bilgisi Hakk'tan geldiği için ma'rifet sahibine "ârif-billâh" denir.
+- İlme'l-yakîn şeriat, ayne'l-yakîn tarikat, hakka'l-yakîn hakikat ve ma'rifettir.
+
+## Keşf, İlham ve Müşâhede
+: Keşf = Perdenin açılmasıyla gizli olanın ortaya çıkması demektir. Gaybî hakikatlere yaşayarak ve temaşa suretiyle vâkıf ve muttalî olmaktır.
+: Mükâşefe = Beden ve his perdesinin kalkması, ruh âleminin seyredilmesidir.
+: İlham = Doğrudan ve aracısız Allah'tan alınan bilgi demektir.
+: Muhâdara = Sâlikin kalbinin Allah'ın esmâsından aldığı feyizle Hakk'ın huzurunda olmasıdır.
+: Müşâhede = Hakk'ın kalpte hazır olmasıdır. Muhâdaranın ileri derecesidir.
+: Feth = Sâlike Hak tarafından kapının açılması sonucu zâhir olan kemâl halleri hakkında kullanılan bir kavramdır.
+: Feyz = Kulun çaba ve iktisâbı olmadan kalbe taşan bilgi ve mânevî haldir.
+- Muhâdaranın ileri derecesi müşâhededir.
+- Nefsteki feth ilim, ruhtaki feth ma'rifet verir.
+
+## Levâih, Tecelli ve Vâridât
+: Levâih = Zuhura gelir gelmez kaybolan tecelli nurudur.
+: Tavârık = Hakikat ehline geceleyin gelen ilhâmlardır.
+: Levâmi' = Nefsi temiz olan ve başlangıç halinde bulunan sâliklere mânâ âleminden zâhir olan göz kamaştırıcı doğuşlardır.
+: Tecelli = Tasavvufta kudret-i ilâhiyye eserlerinin eşyada görünmesidir.
+: Vârid = Kulun kasd ve iradesi olmadan Hakk'dan gelen mânâdır.
+: Havâtır = İnsanın iç âleminde duyulan sestir.
+: Vâkıa = Gayb âleminden kalbe ya misâl yoluyla ya da hitap sûretiyle gelen mânâlar, müjdeli mesajlar hakkında kullanılır.
+- Levâih hemen kaybolan tecelli nuru, tavârık geceleyin gelen ilhamlar, levâmi' başlangıçtaki sâliklere zâhir olan göz kamaştırıcı doğuşlardır.
+- Tecelli rûhânî ve Rabbânî olmak üzere iki türlüdür.
+- Vârid kulun iradesi olmadan Hakk'tan gelen mânâ, havâtır iç âlemde duyulan sestir.

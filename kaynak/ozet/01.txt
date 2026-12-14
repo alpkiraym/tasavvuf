@@ -1,0 +1,54 @@
+# Tasavvufun Mahiyeti
+> Mistisizm ve tasavvuf; tasavvufun özellikleri, "sûfî" kelimesinin kökü, mutasavvıfların tasavvuf tarifleri, tasavvuf klasikleri, tasavvufun konusu ve gayesi.
+
+## Mistisizm
+: Mistisizm = Yunanca'dır. Lügatte, "Dilsiz olmak, konuşmamak, dudakları ve gözleri yummak" gibi anlamlara gelir. Terim olarak, "insanı ahlâkan yüceltme, rûhî saadete erdirme, özündeki hakikati kavratma, görünen dünyanın üstünde ve ötesinde görünmeyenin şuuruna erdirme çabasıdır."
+| Tasavvuf | Mistisizm
+| İnsana ruhî bir yükselme sağlar | Gelip geçici hazlar vardır
+| Istırap önem taşımaz | Istırap önem taşır
+| Terbiye metotları fertlerin karakterine göredir | Bu zenginlik yoktur
+| Manevi yükselişte ferdî gayret esastır | Ferdî gayret esas değildir
+| Sûfî hem vecd ehli hem ilim talibidir | Sadece vecd ehlidir
+| Sohbet esastır (şeyh ve zikir) | Sohbet yoktur
+| Ruhu arıtıp vuslata erdirmek amaçtır | Ruhun cesede hakimiyetini sağlamak amaçtır
+- Mistisizm Yunanca bir kelimedir; lügatte "dilsiz olmak, dudakları ve gözleri yummak" demektir.
+- Mistisizmde ıstırap önem taşır, tasavvufta taşımaz; mistik sadece vecd ehlidir, sûfî hem vecd ehli hem ilim talibidir.
+- Mistisizm ruhun cesede hakimiyetini, tasavvuf ruhu arıtıp vuslata erdirmeyi amaçlar.
+
+## Tasavvuf Nedir?
+| Cibrîl hadîsindeki kavram | Konu olduğu ilim
+| İslâm | Fıkıh
+| Îman | Akâid ve kelâm
+| İhsan | Tasavvuf
+- Cibrîl hadîsinde İslâm fıkhın, îman akâid ve kelâmın, ihsan tasavvufun konusu olmuştur.
+- İhsan: kişinin "Allah'ı görüyormuşcasına kulluk etmesi"; İslâm ve îmanın ileri derecesidir.
+
+## Tasavvufun Özellikleri
+- Tasavvuf manevî tecrübe ile anlaşılan hâl ilmidir, kaal ilmi değildir; konusu ma'rifetullahtır.
+- Tasavvuf mâ-verâe'l-akl bir ilimdir: akıl-üstü, kalb ve vicdan ilmidir (akıl dışı demek değildir).
+- Tasavvuf kitabî bir ilim değildir; mürşidin terbiyesi altında öğrenilir, mürşidin Hz. Peygamber'e ulaşan kesiksiz silsilesi bulunmalıdır.
+
+## Sûfî ve Tasavvuf Kelimelerinin Kökü
+- "Sûfî" kavramı hicrî II. asrın ortalarından sonra yaygınlaştı; ilk defa bu lakapla anılan Câbir b. Hayyân ya da Ebû Hâşim'dir; kavram önce Kûfe ve Basra'da ortaya çıktı.
+- Sûfî kelimesinden önce âbid, zâhid, nâsik, bekkâ isimleri kullanılıyordu.
+- Kök olarak en çok kabul gören: yün anlamındaki "sûf"; Serrâc da bu görüştedir.
+- Suffe tevcihi anlamca doğru, dilbilgisince yanlıştır (nisbeti suffî); Benu's-sûfe nisbetçe doğru ama böyle bir kabile yaşamamıştır.
+
+## Tasavvufun Tarifi ve Kaynağı
+- Zühd bir vasıtadır, bizzat gaye değildir; tasavvufu sadece zühd diye tarif etmek eksik olur.
+- "Tasavvuf sulhü olmayan bir cenktir." (Cüneyd) — tezkiye; "Tasavvuf itirazı terketmektir." (Ebû Sehl Su'lûkî) — teslimiyet.
+- "Hûd sûresi beni ihtiyarlattı." hadisi istikametin zorluğuna işarettir; sûrede istikamet emreden âyet vardır.
+- Hz. Peygamber'in Allah'tan aldığı üç nevi ilim: şerîat ilmi, havâss ilmi, Allah ile kendisi arasındaki ilim (hurûf-ı mukattaa, müteşâbihât).
+- Keşf ve ilham yalnız sahibini bağlar; sûfînin keşfi müctehidin ictihâdı gibidir, hata ihtimali vardır.
+
+## Tasavvufun Kaynakları (Klasikler)
+- Muhâsibî'nin önemli eseri er-Riâye li-hukûkıllâh, Hakîm Tirmizî'ninki Hatmü'l-velâye'dir.
+- Serrâc: el-Luma' · Kelâbâzî: et-Taarruf · Ebû Tâlib Mekkî: Kûtü'l-kulûb · Kuşeyrî: er-Risâle · Hucvirî: Keşfü'l-mahcûb.
+- Gazzâlî: İhyâ · Sühreverdî: Avârifü'l-maârif · İbn Arabî: Fusûs ve Fütûhât · Mevlânâ: Mesnevî.
+
+## Tasavvufun Konusu
+- Tasavvufun konusu genel anlamda Allah, varlık ve insandır.
+- Tasavvuf Allah, insan ve varlık arasındaki ilgiyi vahdet-i vücûd, vahdet-i şühûd ya da tevhîd-i vücûdî ve şühûdî gibi düşünce sistemleri içinde inceler.
+
+## Tasavvufun Gayesi
+- Tasavvufun gayesi Hz. Peygamber'e tam bir ittibâ ile "İnsan-ı Kâmil" yetiştirmek, müslüman için ebedî saadeti sağlamaktır.

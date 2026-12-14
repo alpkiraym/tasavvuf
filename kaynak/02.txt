@@ -1,0 +1,86 @@
+# Tasavvufun Diğer İlimler ve Sanatlarla Münasebeti
+> Tasavvufun tefsir, hadis, fıkıh, kelâm ve ahlâkla; felsefe, sosyoloji, psikoloji, terbiye ve iktisatla; edebiyat, mûsikî, mimari, hat ve tezhiple ilişkisi.
+
+## Tasavvuf ve İslâmî İlimler
+### Tasavvuf ve Tefsir
+¶ Müfessirlerin kullandıkları rivayet ve dirayet metodundan başka, mutasavvıf müfessirlerin kullandığı **"işârî metod"** bazı müteşâbih âyetlerin daha iyi anlaşılmasına yardımcı olmaktadır. Âyetlerin zâhirî mânâlarından başka öze ait bâtınî mânâlarının bulunduğu konusunda ehl-i sünnet bilginleri ittifak halindedir. İhtilâf sadece bâtınî cihetin keyfiyeti ve mahiyeti konusundadır.
+¶ Mutasavvıflar, işârî tefsire dair müstakil eserler vücuda getirmişlerdir. Bu tefsirlerden başlıcaları şunlardır:
+| Müellif | Vefat | İşârî tefsir
+| Ebû Abdurrahman Sülemî | 412/1021 | Hakâiku't-tefsîr
+| Abdülkerîm Kuşeyrî | 465/1072 | Letâifü'l-işârât
+| Abdürrezzâk Kâşânî | 730/1330 | Te'vîlâtü'l-Kur'ân
+| Nimetullah Nahcuvânî | 902/1496 | el-Fevâtihu'l-ilâhiyye
+| Bursalı İsmâil Hakkı | 1137/1725 | Rûhu'l-beyân
+### Tasavvuf ve Hadis
+¶ Tasavvufî hayatın temelini oluşturan Hz. Peygamber (s.a.s.)'in rûhî ve zühdî hayatı ile, bu konudaki sözleri, tasavvuf ile hadis ilmini birbirine yaklaştırmıştır. **Kitâbü'z-zühd**'ler, hadis ilmiyle tasavvuf arasında bir köprü görevi görmüştür.
+¶ Mutasavvıfların başlangıçtan beri hadis ilmiyle meşgul olduğu ve ilk zâhid-sûfîlerin ekserisinin muhaddis bulunduğu bilinmektedir. Ancak mutasavvıfların hadis rivayeti konusunda muhaddislerin gösterdikleri titizliği gösterdiklerini söylemek zordur. Çünkü mutasavvıflar, hadisleri bir irşad vesilesi ve ahlâkî öğüt şeklinde değerlendirmişler ve hadis rivayetinde özellikle sened konusu üzerinde pek fazla durmamışlardır. Mutasavvıflardan bazılarının eserlerinde görülen zayıf ya da mevzû hadislerin varlığının sebebi budur.
+¶ Bir başka alâkası da, tefsir ilminde olduğu gibi, hadislerin de işârî üslûpta şerhedilmesi ve muhtelif tasavvufî konularda **kırk hadis** mecmualarının meydana getirilmesidir. Bu çığırı açanların başında **Hakîm Tirmizî** (ö. 320/932) gelir. O'nun **Nevâdirü'l-usûl** adlı eseri ilk tasavvufî hadis şerhi sayılabilir. O'ndan başka:
+| Müellif | Vefat | Eser
+| Ebû Bekir Kelâbâzî | 380/990 | Bahrü'l-fevâid
+| Ahmed er-Rıfâî | 578/1183 | Hâletü ehli'l-hakîka maallah
+| Sadreddin Konevî | 673/1274 | Şerhu hadîs-i erbaîn
+| İbn Ebî Cemre | 699/1300 | Behcetü'n-nüfûs
+### Tasavvuf ve Fıkıh
+¶ İlimler henüz bağımsız hale gelmediği için "fıkıh" kelimesiyle genellikle "mutlak ilim" kasdedilirdi. Ancak daha sonraları **"el-Fıkhu'l-ekber"** tâbiri akaid ve tevhid ilminin; **"el-Fıkhu'l-vicdânî"** ya da **"Fıkh-ı bâtın"** ve **"İlmü'l-kulûb"**, nefs tezkiyesi, ahlâk eğitimi ve tasavvuf ilminin konusu olmuştur.
+¶ Fakihler, namaz, oruç, hacc gibi ibadetlerle nikâh, talâk, ticaret ve kısas gibi muamelâtı inceleyip hükümlerini tedvin ederken, mutasavvıflar zühd, takva ve ihlâs gibi bâtınî ahkâmı canlı örnekler halinde halka sunmaya gayret göstermişler ve fukahânın bıraktığı boşluğu doldurmaya çalışmışlardır.
+¶ Fıkhın incelediği konulardan biri de **"hikmet-i teşrî"**dir. Tasavvuf da ibadet ve tâatlardaki hikmetleri genellikle "manevî incelikler" olarak inceler. ("Esrâru's-salât" ve "esrâru's-savm" babları)
+¶ Fıkıh ve tasavvuf, inceledikleri konular itibarıyla aynı olmakla birlikte, vasıta ve vesileleri farklıdır. Her ikisinin kaynağı Kur'an ve sünnettir. Ancak fıkıh ilmi, akıl ile istinbat ve burhan yolunu, mutasavvıflar ise manevî tecrübe ve mükâşefe yolunu izlemektedirler.
+### Tasavvuf ve Kelâm
+¶ Allah, insan ve kâinât mes'eleleri, ilm-i kelâm gibi tasavvufun da konusudur. Ancak kelâm ilmi, bu konuları incelerken İslâm kanunu; yani kitap ve sünneti esas alarak akıl aracılığıyla çözüm aramaya çalışmakta; tasavvuf aynı konuları kitap ve sünnet çizgisinde, fakat keşf ve ilham yoluyla, manevî tecrübelerle çözümlemeye çalışmaktadır.
+| İlim | Kaynak | Yol
+| Fıkıh | Kur'an ve sünnet | Akıl ile istinbat ve burhan
+| Kelâm | Kitap ve sünnet | Akıl
+| Tasavvuf | Kitap ve sünnet | Manevî tecrübe, keşf, ilham, mükâşefe
+### Tasavvuf ve Ahlâk
+¶ İslâmın amelî ahlâk anlayışı, daha çok mutasavvıflarca gerçekleştirilmiş ve onlar tarafından temsil edilmiştir. Teorik ahlâk ise, genellikle İslam filozoflarınca geliştirilip temsil edilmiştir. Tasavvuf, bir eğitim müessesesi olarak; nefsin tezkiyesi, kalbin tasfiyesi ve ahlâkın güzelleştirilmesiyle meşgul bulunduğu için, bazılarınca ahlâk olarak da tanımlanmıştır. Bu bakımdan tasavvuf ile ahlâk içiçedir.
+* İşârî metod bazı müteşâbih âyetlerin daha iyi anlaşılmasına yardımcı olur; ehl-i sünnet âyetlerin bâtınî mânâları bulunduğunda ittifak eder, ihtilâf bâtınî cihetin keyfiyetindedir.
+* İşârî tefsirler: Sülemî (Hakâiku't-tefsîr), Kuşeyrî (Letâifü'l-işârât), Kâşânî (Te'vîlât), Nahcuvânî (el-Fevâtihu'l-ilâhiyye), Bursalı İsmâil Hakkı (Rûhu'l-beyân).
+* Kitâbü'z-zühd'ler hadis ile tasavvuf arasında köprüdür; ilk tasavvufî hadis şerhi Hakîm Tirmizî'nin Nevâdirü'l-usûl'üdür.
+* Mutasavvıfların eserlerinde zayıf/mevzû hadis bulunmasının sebebi senede fazla durmamalarıdır.
+* el-Fıkhu'l-ekber akaidin; el-Fıkhu'l-vicdânî, fıkh-ı bâtın ve ilmü'l-kulûb tasavvufun konusu oldu.
+* Amelî ahlâkı mutasavvıflar, teorik ahlâkı İslam filozofları temsil etmiştir.
+
+## Tasavvuf ve Sosyal İlimler
+### Tasavvuf ve Felsefe
+¶ Tasavvuf varlık, insan ve Allah konusunu inceleyen bir ilim olduğundan, konuları itibarıyla felsefeyle irtibatlıdır. Tasavvufun adı geçen konuları incelerken kullandığı araç, Kitap, sünnet ve keşf ile ilm-i ledün denilen bilgi yollarıdır. Tasavvuf, felsefe gibi aklî bir ilim değildir.
+### Tasavvuf ve Sosyoloji (İctimâiyat)
+¶ Tasavvuf kurduğu müesseselerle ferd planında olduğu kadar, toplum planında da hizmetler ifa etmiştir. Tasavvuf bir halk hareketi olduğundan, tarîkat ve tekkeler, tasavvufun kurduğu sosyal kurumlar olarak hizmet etmişlerdir. Bugünkü modern sosyolojinin gerçekleştiremediği "İnsan Hakları"nı tasavvuf yüzyıllar boyu fiilen tatbik etmiştir. İslâmın sosyolojik tarafını incelemek isteyen araştırıcıların, tasavvuftan vâreste kalmaları düşünülemez.
+### Tasavvuf ve Psikoloji
+¶ Tasavvuf insana önce kendini, ardından Rabbini tanımayı öğrettiği, ruhî hayattaki nefsânî (iç) problemleri çözmeye çalıştığı, insanın insanlarla ilişkilerindeki problemlerine çözümler ürettiği ve ferdi rûhî olgunluğa eriştirmeyi hedeflediği için, psikoloji ile yakından ilgilidir.
+### Tasavvuf ve Terbiye
+¶ Değişik ruh yapılarına sahip insanları durumlarına göre nasıl terbiye ettiğini tetkik etmek, tasavvufun daha iyi anlaşılmasını sağlayacak ve İslâmın eğitim yönü hakkında fikir verecektir. Tasavvufun eğitim açısından en önemli hususiyeti, eğitimde anne ve baba ile çocuklardan oluşan **aile sistemini** örnek alıp, aile sıcaklığında eğitmeye çalışmasıdır.
+¶ Asya bozkırlarında çadır çadır dolaşan Ahmed Yesevî'nin dervişleri, pek çok Türk'ün hidayet bulmasına vesile olmuştur. Tekke ve tarîkatlar, asırlar boyu müslümanların dînî, ahlakî yönden yetiştirildiği, estetik ve sanat yönünden eğitildiği müesseselerdir. Fütüvvet teşkilatına bağlı ahîlerin genellikle bir sanat erbabı olması bunu ifade eder.
+### Tasavvuf ve Ekonomi (İktisad)
+¶ İsraf ekonomisinin tüketim ağırlıklı anlayışına mahkûm edilmek istenen **"Bir lokma, bir hırka"** anlayışı, aslında tüketimdeki nihaî sınırı gösterir. Ayrıca insanın ihtiyaç ve isteklerine gem vurarak fazilet ve diğergamlığa yer vermesi gereğini telkin eder. Tasavvufun genel anlamda iktisadî hayata müsbet etki ettiği malumdur. Nitekim teslimiyyet ve tevekkül içinde, işlerinde ve san'atlarında sadakat ve samimiyetle çalışan tarîkat mensupları, iktisadî hayatın inkişafını sağlamışlardır.
+* Tasavvuf konuları itibarıyla felsefeyle irtibatlıdır ama felsefe gibi aklî bir ilim değildir; aracı kitap, sünnet, keşf ve ilm-i ledündür.
+* Tasavvufun eğitimdeki en önemli hususiyeti aile sistemini örnek alıp aile sıcaklığında eğitmesidir.
+* "Bir lokma, bir hırka" anlayışı tüketimdeki nihaî sınırı gösterir.
+
+## Tasavvuf ve Güzel San'atlar
+¶ "Sanâyi-i nefîse" olarak anılan güzel sanatlarla tasavvuf dâima ilişkilidir. Bu âlemde yaşayan insanlar genellikle üç gruba ayrılırlar: a. Aklî yönü kuvvetli olanlar, b. Kalplerine güvenenler, c. Mahâretleri ellerinde olan ve zenaate yatkın tipler. Sûfîler genellikle **ikinci gruptadır**. Meslekleri his, heyecan ve gönül âlemi olan sûfîlerin güzel sanatlarla meşgul olması kadar tabiî bir şey düşünülemez.
+### Tasavvuf ve Edebiyat-Şiir
+¶ İlk sûfîler dînî his ve heyecanlarını genellikle kısa cümleler ve vecizeler halinde söylemişler, şiire pek ilgi duymamışlardır. İlk asırlardaki dili de Arapça'dır. Hicrî **IV. asırdan** itibaren **Farsça**'nın, **VIII. asırdan** itibaren de **Türkçe**'nin tasavvuf edebiyat dili olduğu görülmektedir. Dualar, tevhidler, naatler, münacat, ilâhî, vird, zikir ve medhiyeler, tasavvufî edebiyatın konusunu teşkil eder.
+| Dil | Eser veren sûfî şairler
+| Arapça | İbn Arabî, İmam Gazzâlî, İbn Fârız, Yâfiî, Nablusî, İbn Atâullah İskenderî, Ebû Hayyân
+| Farsça | Hâfız, Attâr, Rûdekî, Senâî, Enverî, Mevlânâ ve oğlu Sultan Veled, Şeyh Sâdî
+¶ Türkçe'de tasavvuf edebiyatını iki kategoride incelemek gerekir:
+1. **Tekke Edebiyatı:** Hece vezni ile, sanat endişesinden uzak söylenmiştir. Bunların başında Ahmed Yesevî, Yunus Emre, Eşrefoğlu, Hacı Bayram Velî, Üftâde, Aziz Mahmud Hüdâyî ve Erzurumlu İbrahim Hakkı gelir.
+2. **Divan Edebiyatı:** Genellikle aruz vezniyle yazılan ve sanatkârâne üslûbu bulunan divan şairlerinin eserleridir. Bunların başında Şeyhî, Nev'î, Atâyî, Nef'î, Nizâmî, Nâilî, Nâbî, Fuzûlî, Bâkî, Nahîfî, Neşâtî, Fasîh, Hayretî, Yenişehirli Avnî ve Şeyh Gâlib Dede gelir.
+| | Tekke edebiyatı | Divan edebiyatı
+| Vezin | Hece | Aruz
+| Üslûp | Sanat endişesinden uzak | Sanatkârâne
+| Başlıca isimler | Yesevî, Yunus Emre, Hacı Bayram | Fuzûlî, Bâkî, Şeyh Gâlib
+### Tasavvuf ve Mûsikî
+¶ İlk devir sûfîleri, genellikle mûsikîye pek hoş bakmamışlardır. Fakat hicrî **III. asırdan** itibaren sûfîler mûsikînin dînî his ve heyecanları uyarıp coşturan bir özelliğe, insanı Allah'a yaklaştıran bir meziyete sahip olduğuna kanaat getirmeye başladılar. Şiblî, Hâris Muhâsibî, Cüneyd ve Zünnûn gibi ilk mutasavvıflar, semâı medhetmişler, semâ meclislerine devam etmişler ve onun ruhu yüceltici sihirli bir tesire sahip bulunduğunu açık bir dille beyan etmişlerdir. Serrâc el-Luma'da; Ebû Bekir Kelâbâzî et-Taarruf'ta; Kuşeyrî Risâle'de; Gazzâlî İhyâ'da; Sühreverdî Avârifü'l-maârif'te bu konuya yer vermiş ve uzun değerlendirmelerde bulunmuşlardır.
+¶ Kur'ân-ı Kerîm'de mûsikînin leh ve aleyhinde açık bir hüküm yoktur. Hadislerin bazısı semâ ve mûsikînin cevazını, diğer bazısı da haramlığını ifade edecek mâhiyettedir. Bu yüzden mutasavvıflar da mutasavvıflara muhalif olanlar da, bu hadisleri kendi fikir ve kanaatlerini teyid edecek şekilde yorumlamışlardır.
+¶ Mûsikî, özellikle **Mevlevî** tekkelerinde özel bir ilgi görmüştür. Diğer dergâhlarda da zikir sırasında kullanılan mûsikî ve mûsikî aletleri, tasavvufu mûsikî ile âdeta bütünleştirmiştir. **Nakşibendîlerin dışında**, genellikle tarikatlar bu konuya sıcak bakmışlar, dergâhlarından pekçok mûsikîşinas yetiştirmişlerdir.
+### Tasavvuf ve Mi'mârî
+¶ Tasavvufun çok önemli sayılacak mimari eserlerin meydana gelmesinde etkili olduğu şüphesizdir. Tasavvuf, şeyhlerin âyin ve zikir yapmaları için **tekke, dergâh, âsitâne, zâviye ve hankâh** gibi isimlerle yeni bir takım müesseselerin kurulmasına, büyük mutasavvıfların ölümünden sonra inşa edilen **türbe ve kümbet** gibi binalarla, ziyaretçilerin ağırlanması için yaptırılan **imârethaneler** gibi kurumların ortaya çıkışına zemin hazırladığı gibi, yeni bir mimari üslûbun meydana gelmesine de etkili olmuştur.
+### Tasavvuf ve Hüsn-i Hat - Tezhib
+¶ İslâm âleminde resim, dinî mülahazalarla hoş karşılanmadığı için, müslüman san'atkârlar, ellerindeki fıtrî kabiliyetlerini, **hüsn-i hat** denilen güzel yazı ve **tezhib** denilen süslemeye çevirmişlerdir. Tekkeler, bir bakıma güzel san'atların gelişip kurumlaştığı ihtisas alanları gibi hizmet vermişlerdir. İslâm ve Türk tarihinin en büyük hat ustaları ile müzehhibleri tasavvuf ve tekke çevrelerinde himaye ve teşvik görmüş ve buralarda vârislerini ve haleflerini yetiştirmişlerdir. Karahisârî, Hasan Rızâ, Râkım, Altunbezer, Şefik Bey ve Yesârî-zâde gibi hat sanatının devleri, genellikle bu ortamda yetişmiş insanlardır. Tasavvufî düşünce, bunlardan başka oyma, kakma, cild, dikiş-nakış, dokuma ve örme gibi el sanatlarında da etkili olmuştur.
+* Sûfîler, insanların üç grubundan "kalplerine güvenenler" grubundadır.
+* Tasavvuf edebiyatının dili ilk asırlarda Arapça; hicrî IV. asırdan itibaren Farsça, VIII. asırdan itibaren Türkçe.
+* Tekke edebiyatı hece vezniyle, sanat endişesinden uzak; divan edebiyatı aruzla, sanatkârâne.
+* Sûfîler hicrî III. asırdan itibaren mûsikîye olumlu bakmaya başladı; Kur'an'da mûsikî hakkında açık hüküm yoktur.
+* Mûsikî özellikle Mevlevî tekkelerinde ilgi gördü; Nakşibendîler dışında tarikatlar mûsikîye sıcak baktı.
+* Karahisârî, Hasan Rızâ, Râkım, Altunbezer, Şefik Bey ve Yesârî-zâde tekke ortamında yetişen hattatlardır.

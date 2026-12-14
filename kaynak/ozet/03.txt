@@ -1,0 +1,37 @@
+# Tasavvuf Tarihi ve Zühd Dönemi
+> Tasavvuf tarihinin tarifi, kaynakları (sûfî tabakâtı) ve üç dönemi; Asr-ı saadetten hicrî II. asrın sonuna kadar zühd hayatı ve ilk zühd mektepleri.
+
+## Tasavvuf Tarihi Nedir?
+: Tasavvuf Tarihi = İslâmın ruhânî ve manevî hayatı demek olan tasavvufun ortaya çıkışını, müesseselerini, büyük fikir adamlarını ve mutasavvıflarını, tarikatları ve tarîkat kurucularını, diğer İslâmî müesseselerle münasebetini, tarihî seyri içinde inceleyen ilmin adıdır.
+
+## Tasavvuf Tarihinin Kaynakları (Sûfî Tabakâtı)
+- En eski sûfî tabakat kitabı Sülemî'nin Tabakâtü's-sûfiyye'sidir (103 sûfî, beş tabaka); Herevî'nin aynı adlı eseri onun Farsça tercemesidir.
+- İbnü'l-Cevzî'nin Sıfatü's-safve'si, Ebû Nuaym'ın Hilyetü'l-evliyâ'sının özetidir.
+- Câmî'nin Nefehâtü'l-üns'ü Herevî'nin eseri esas alınarak yazılmış, ondan daha geniş bir tabakattır.
+- Attâr'ın Tezkiretü'l-evliyâ'sı Farsçadır; Câfer Sâdık'tan başlar.
+
+## Tasavvuf Tarihinin Dönemleri
+- Tasavvuf tarihi üç döneme ayrılır: zühd, tasavvuf ve tarîkat dönemi.
+- Tasavvuf dönemi yaklaşık üç, üçbuçuk asır sürer; Cüneyd, Bâyezîd, Nûrî, Hallâc, Serrâc ve Gazzâlî bu dönemde yetişti.
+
+## Ashâb-ı Suffe ve Zühdî Hayat
+- Serrâc'a göre fakr-ı tammı seçenlerin imamı Hz. Ebû Bekir, dünyanın yarısından geçenlerin önderi Hz. Ömer'dir.
+- Ebû Hüreyre, Selmân-ı Fârisî, Suheyb-i Rûmî, Ebû Mûsâ el-Eş'arî ve Ebû Zer ashâb-ı suffedendir.
+
+## Tâbiîn Devri Zühd Hayatı
+: Üveysîlik = Zaman içinde, "bir mürşidden görüşmeden manevî yolla; rüya tarîkıyla feyz almanın" adı olmuştur.
+- Hasan Basrî pek çok tarîkatın silsilesinde yer alır ve ilk tasavvufî düşüncenin sahibi sayılır.
+- Üveysîlik: bir mürşidden görüşmeden, manevî yolla, rüya tarîkıyla feyz almak.
+- Ömer b. Abdülazîz hulefâ-i râşidînin beşincisi ve ikinci asrın müceddidi sayılır.
+
+## İlk İki Asırda Başlıca Zühd Mektepleri
+| Mektep | Öne çıkan isimler | Ayırıcı özellik
+| Medine | Saîd b. Müseyyeb | Kur'an ve sünnet esaslarının ilk yansıdığı yer
+| Kûfe | Tâvûs b. Keysân, Saîd b. Cübeyr, Ebû Hâşim Sûfî | Bekkâûn / Tevvâbûn; ilk "sûfî" lakabı
+| Basra | Hasan Basrî, Râbia Adeviyye | Korku-hüzün ekolü ve sevgiye dayalı zühd
+| Horasan | İbrâhim b. Edhem, Fudayl b. İyâz, Şakîk-i Belhî | Tevekkül; rızâyı hal sayma
+- İlk iki asrın zühd mektepleri: Medine, Kûfe, Basra ve Horasan.
+- Kûfe'de Hz. Hüseyin'in şehadetinden sonra pişmanlıkla zühde yönelenlere "Bekkâûn" ve "Tevvâbûn" dendi; ilk "sûfî" lakabıyla anılanlar genellikle Kûfelidir.
+- Hasan Basrî kitap ve sünnete dayalı ehl-i sünnet anlayışını ilk sistemleştiren zâhid-sûfîdir; korku ve hüzün ekolünün kurucusudur.
+- Sevgiye dayalı zühdün ilk temsilcisi Râbia Adeviyye'dir; ibadete karşılık cennet beklemeyi ücretli hizmetçiliğe benzetir.
+- Horasan zâhidleri tevekkülü "Allah'ın vaadine karşı nefsin tam itmi'nanı" diye yorumlar; rızâyı hal sayıp Bağdad ekolünden ayrılır.

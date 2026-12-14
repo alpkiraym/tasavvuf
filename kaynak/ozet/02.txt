@@ -1,0 +1,32 @@
+# Tasavvufun Diğer İlimler ve Sanatlarla Münasebeti
+> Tasavvufun tefsir, hadis, fıkıh, kelâm ve ahlâkla; felsefe, sosyoloji, psikoloji, terbiye ve iktisatla; edebiyat, mûsikî, mimari, hat ve tezhiple ilişkisi.
+
+## Tasavvuf ve İslâmî İlimler
+| Müellif | Vefat | İşârî tefsir
+| Ebû Abdurrahman Sülemî | 412/1021 | Hakâiku't-tefsîr
+| Abdülkerîm Kuşeyrî | 465/1072 | Letâifü'l-işârât
+| Abdürrezzâk Kâşânî | 730/1330 | Te'vîlâtü'l-Kur'ân
+| Nimetullah Nahcuvânî | 902/1496 | el-Fevâtihu'l-ilâhiyye
+| Bursalı İsmâil Hakkı | 1137/1725 | Rûhu'l-beyân
+- İşârî metod bazı müteşâbih âyetlerin daha iyi anlaşılmasına yardımcı olur; ehl-i sünnet âyetlerin bâtınî mânâları bulunduğunda ittifak eder, ihtilâf bâtınî cihetin keyfiyetindedir.
+- İşârî tefsirler: Sülemî (Hakâiku't-tefsîr), Kuşeyrî (Letâifü'l-işârât), Kâşânî (Te'vîlât), Nahcuvânî (el-Fevâtihu'l-ilâhiyye), Bursalı İsmâil Hakkı (Rûhu'l-beyân).
+- Kitâbü'z-zühd'ler hadis ile tasavvuf arasında köprüdür; ilk tasavvufî hadis şerhi Hakîm Tirmizî'nin Nevâdirü'l-usûl'üdür.
+- Mutasavvıfların eserlerinde zayıf/mevzû hadis bulunmasının sebebi senede fazla durmamalarıdır.
+- el-Fıkhu'l-ekber akaidin; el-Fıkhu'l-vicdânî, fıkh-ı bâtın ve ilmü'l-kulûb tasavvufun konusu oldu.
+- Amelî ahlâkı mutasavvıflar, teorik ahlâkı İslam filozofları temsil etmiştir.
+
+## Tasavvuf ve Sosyal İlimler
+- Tasavvuf konuları itibarıyla felsefeyle irtibatlıdır ama felsefe gibi aklî bir ilim değildir; aracı kitap, sünnet, keşf ve ilm-i ledündür.
+- Tasavvufun eğitimdeki en önemli hususiyeti aile sistemini örnek alıp aile sıcaklığında eğitmesidir.
+- "Bir lokma, bir hırka" anlayışı tüketimdeki nihaî sınırı gösterir.
+
+## Tasavvuf ve Güzel San'atlar
+| Dil | Eser veren sûfî şairler
+| Arapça | İbn Arabî, İmam Gazzâlî, İbn Fârız, Yâfiî, Nablusî, İbn Atâullah İskenderî, Ebû Hayyân
+| Farsça | Hâfız, Attâr, Rûdekî, Senâî, Enverî, Mevlânâ ve oğlu Sultan Veled, Şeyh Sâdî
+- Sûfîler, insanların üç grubundan "kalplerine güvenenler" grubundadır.
+- Tasavvuf edebiyatının dili ilk asırlarda Arapça; hicrî IV. asırdan itibaren Farsça, VIII. asırdan itibaren Türkçe.
+- Tekke edebiyatı hece vezniyle, sanat endişesinden uzak; divan edebiyatı aruzla, sanatkârâne.
+- Sûfîler hicrî III. asırdan itibaren mûsikîye olumlu bakmaya başladı; Kur'an'da mûsikî hakkında açık hüküm yoktur.
+- Mûsikî özellikle Mevlevî tekkelerinde ilgi gördü; Nakşibendîler dışında tarikatlar mûsikîye sıcak baktı.
+- Karahisârî, Hasan Rızâ, Râkım, Altunbezer, Şefik Bey ve Yesârî-zâde tekke ortamında yetişen hattatlardır.

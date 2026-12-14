@@ -1,0 +1,81 @@
+# Amelî Tasavvufun Meseleleri
+> Kerâmet, rüya ve ricâlü'l-gayb; silsile ve icazet; istimdâd, tevessül ve teveccüh; râbıta, dereceleri, basamakları ve sûfîlere göre delilleri.
+
+## Kerâmet
+: Kerâmet = İkram, kerem, lütuf ve ihsân demektir. Mü'min bir kulda hârikulâde halin zuhur etmesine "kerâmet" adı verilir.
+: Kevnî kerâmet = Bazı olağanüstü haller göstermektir. Havada uçmak, denizde yürümek gibi.
+: Hakikî kerâmet = İlim, ma'rifet ve ahlâkla ilgili olağanüstü bir mazhariyettir.
+- Ehl-i sünnet kerâmetin hak olduğunda müttefiktir; inançsızlardaki olağanüstü haller istidrâc, sihir veya mekrdir.
+- Kur'an'daki deliller: Hızır, Hz. Meryem, Hz. Süleyman'ın veziri ve Hz. Mûsâ'nın annesinin kıssaları; hadiste mağarada mahsur kalan üç arkadaş.
+- Kerâmet kevnî (havada uçmak, denizde yürümek) ve hakikî (ilim, ma'rifet, ahlâk) diye ikiye ayrılır.
+- Gizliliği esas olduğu için kerâmete "hayzü'r-ricâl" denmiştir.
+
+## Rüya
+: Rüya = Uyku halinde zihinde beliren düşünce ve olaylar demektir.
+| Kaynağı | Özelliği
+| Allah'tan | Açıktır, yoruma ihtiyaç göstermez
+| Melekten | Tâbire muhtaçtır
+| Şeytandan | "Adgâsü ahlâm"dır; aslı ve kaynağı yoktur
+- Rüya üç türlüdür: Allah'tan (açık), melekten (tâbire muhtaç), şeytandan (adgâsü ahlâm).
+- "Mü'minin rüyası nübüvvetin kırkaltı cüz'ünden biridir."
+- Nakşbendîler ve Melâmîler rüyaya pek itibar etmez: "Rüyayı bırak, rü'yete bak."
+
+## Ricâlü'l-Gayb
+: Abdal = Bedel kelimesinin çoğuludur. Büyük peygamberlerin yerine, onlardan bedel anlamınadır.
+: Revâsî = Seçkin velilerdir. Revâsî'yi kutup idare eder.
+: İmâmân = Bir başka tasnife göre kutuptan sonra gelen iki kişiye "imâmân" denir. Bunlardan birine "imâm-ı yemîn", diğerine "imâm-ı yesâr" adı verilir.
+: Kutup = Lügatte değirmen taşının iği demektir. Istılahta en büyük velîdir. Bütün ricâlin başı, kâinâtta tasarruf sahibidir.
+: Gavs = Darda kalındığında iltica ve istimdad edilen kutuptur.
+| Ricâlü'l-gayb | Açıklama
+| Kutup | En büyük velî; ricâlin başı (lügatte değirmen taşının iği)
+| Gavs | Darda iltica edilen kutup (Gavs-ı a'zam: Abdülkādir Geylânî)
+| İmâmân | Kutuptan sonraki iki kişi: imâm-ı yemîn ve imâm-ı yesâr
+| Abdal | Büyük peygamberlerin bedeli
+| Nücebâ | Sayıları sekiz ya da kırk
+| Nukabâ | Sayıları on ya da üç yüz; insanların iç dünyasından haberdar
+- Kutup en büyük velîdir; lügatte değirmen taşının iğidir.
+- Gavs darda kalındığında istimdad edilen kutuptur; Abdülkādir Geylânî "Gavs-ı a'zam"dır.
+- Nücebâ sekiz ya da kırk, nukabâ on ya da üç yüz kişidir.
+
+## Silsile
+: Silsile = Tarikat şeyhlerinin Hz. Peygamber (s.a.s.)'e kadar uzanan üstadlar zincirine verilen addır.
+- Günümüze kadar devam eden iki silsile vardır: Hz. Ebû Bekir ve Hz. Ali vasıtasıyla; diğerleri munkarız oldu.
+- Silsilede görüşmesi tarihen mümkün olmayanların feyzi üveysî tarik iledir.
+- Silsileleri tesbit eden eserlere silsilenâme, ehl-i beytten birinin bulunduğu silsileye silsiletü'z-zeheb denir.
+
+## İcazet
+: İcazet = Şeyhlerin mürîd yetiştirmek üzere ehliyetini isbatlamış ve seyr u sülûkünü tamamlamış olan mensuplarına verdikleri yazılı veya şifahî izindir.
+: Hilâfet-i nâkısa = Şeyhin hayatıyla sınırlı olmak üzere verilen hilâfettir. Bu icazetin hükmü, şeyhin vefatıyla sona erer.
+: Hilâfet-i tâmme = Şeyhin vefatından sonra da onun yerine geçmeye imkân sağlayan hilafet icâzetnâmesidir.
+- Yazılı icazet belgesine icâzetnâme denir; icazet alan sâlik halife sayılır, tekke açabilir.
+- Hilâfet-i nâkısa şeyhin vefatıyla sona erer; hilâfet-i tâmme şeyhin yerine geçmeye imkân verir.
+
+## İstimdâd
+: İstimdâd = Meded dilemek, yardım istemek demektir.
+- Tasavvufta büyüklerden istimdad onların şahsından taleb değil, ind-i ilâhîdeki itibarlarıyla tevessüldür; kişide bizzat varlık görülürse caiz olmaz.
+
+## Tevessül
+: Tevessül = Birşeyi veya bir şahsı Allah için aracı ve vasıta kılmak, şefaatçı ve vesile edinmek anlamınadır.
+- Tevessülün delilleri: "Vesile arayın" âyeti; Hz. Ömer'in Hz. Abbas ile yağmur duası; gözleri kapanan kimseye öğretilen dua.
+- Sâlih (diri) kişileri vesile edinmek genellikle kabul edilir; ihtilaflı olan ölmüş kimselerle tevessüldür.
+
+## Teveccüh
+: Teveccüh = Yöneliş demektir. Genelde Hakk'a yöneliş ve kalbî alâka için kullanılır.
+- Müridden mürşide teveccüh Nakşbendîlikte "râbıta-i muhabbet"tir; ayrıca lafza-i celâl zikrinde "teveccüh-i kalbî" vardır.
+
+## Râbıta
+: Râbıta = Bağ, alâka ve vuslat anlamınadır. Tasavvufta kâmil ahlâk sahibi kişilerle kurulması istenen sevgi bağıdır; sevenle sevilenin bir olmasıdır.
+| Basamak | Muhtevası | Fenâ derecesi
+| Mübtedîlerin râbıtası | "Kişi sevdiğiyle beraberdir" ve "Bir topluluğa benzemeye çalışan onlardandır" hadisleri gereği mürşide huzurdaki edebi gıyabında da göstermek, şeyhin boyasına boyanmak | Fenâ fi'ş-şeyh
+| Mutavassıtların râbıtası | Hayatın her anında Rasûlullah'ın huzurunda gibi hareket etmek; üsve-i hasene olan ahlâkıyla bütünleşmek | Fenâ fi'r-Rasûl
+| Müntehîlerin râbıtası | "Nerede olursanız olun O sizinle beraberdir" ve "Biz insanoğluna şah damarından daha yakınız" âyetlerinin sırrını idrak: râbıta-i huzur | Fenâ fillâh
+- Râbıta ilk devir sûfîlerinde lafız olarak yoktur; Nakşibendiyye'ye has gibi görünse de bütün tarikatlarda vardır.
+- Tasavvufta râbıtanın amacı râbıta-i huzurdur: her an Allah'ı karşımızda görür gibi yaşamak.
+- Sevginin üç derecesi: tabiî râbıta, bayağı râbıta, mukaddes değerlere gönül bağı (tasavvuftaki râbıta).
+- Râbıtanın üç basamağı: mübtedî (fenâ fi'ş-şeyh), mutavassıt (fenâ fi'r-Rasûl), müntehî (fenâ fillâh).
+
+## Sûfîlere Göre Râbıtanın Delilleri
+- Beraberlik iki türlüdür: hakikî (aynı mecliste) ve hükmî (sûret ve sîreti gıyaben tahayyül).
+- "Râbıta manevî rü'yetten başka birşey değildir." (ittiba âyeti)
+- Zemahşerî'ye göre Hz. Yûsuf'un gördüğü burhan, Hz. Ya'kûb'un sûretinin gözünün önünde canlanmasıdır.
+- Sûfîlere göre râbıta şirk değil, müridin model şahsiyete benzemesi ve beraberliği kalb ile sürdürmesidir.

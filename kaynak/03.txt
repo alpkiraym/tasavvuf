@@ -1,0 +1,102 @@
+# Tasavvuf Tarihi ve Zühd Dönemi
+> Tasavvuf tarihinin tarifi, kaynakları (sûfî tabakâtı) ve üç dönemi; Asr-ı saadetten hicrî II. asrın sonuna kadar zühd hayatı ve ilk zühd mektepleri.
+
+## Tasavvuf Tarihi Nedir?
+: Tasavvuf Tarihi = İslâmın ruhânî ve manevî hayatı demek olan tasavvufun ortaya çıkışını, müesseselerini, büyük fikir adamlarını ve mutasavvıflarını, tarikatları ve tarîkat kurucularını, diğer İslâmî müesseselerle münasebetini, tarihî seyri içinde inceleyen ilmin adıdır.
+
+## Tasavvuf Tarihinin Kaynakları (Sûfî Tabakâtı)
+1. **Ebû Abdurrahman es-Sülemî** (ö. 412/1021): **Tabakâtü's-sûfiyye**'si. Hicrî II. asırdan başlayarak, kendi dönemine kadar olan tasavvuf büyüklerini anlatır. **En eski sûfî tabakat kitabıdır.** Müellif, sûfîleri beş tabakada ele alır. Sûfî sayısı 103'tür. el-Ensârî el-Herevî'nin (ö. 481/1088) aynı adı taşıyan eseri, Sülemî'nin tabakâtının Farsça tercemesidir. Bazı tasarruflarda bulunmuştur.
+2. **Ebû Nuaym İsfahânî** (ö. 430/1038): **Hilyetü'l-evliyâ ve Tabakâtü'l-asfiyâ**'sı. Sahâbîlerden başlayarak tâbiîn, tebe-i tâbiîn devrinde ve müellifin çağına kadar olan dönemde yaşayan 700 kadar zâhid ve sûfînin hayatını, fikir ve görüşleriyle rivayetlerini ihtiva etmektedir.
+3. **İbnü'l-Cevzî** (ö. 595/1198): **Sıfatü's-safve**'si. Ebû Nuaym'ın Hilyetü'l-evliyâ'sının değişik bir tasnifle yapılmış özetidir.
+4. **Ferîdüddîn Attâr** (ö. 627/1229): **Tezkiretü'l-evliyâ**'sı. Hz. Peygamber (s.a.s.)'in soyundan Câfer Sâdık'tan başlayarak 97 zâhid ve sûfînin terceme-i hal ve menkıbelerini ihtiva eden eser, Farsçadır.
+5. **İbnü'l-Mulakkın** (ö. 804/1402): **Tabakâtü'l-evliyâ**'sı. Eser, tanzimi itibariyle Tabakâtü's-sûfiyye'ye benzemekle birlikte, ihtiva ettiği terceme-i haller açısından ondan çok zengindir.
+6. **Abdurrahman Câmî** (ö. 892/1487): **Nefehâtü'l-üns min hadarâti'l-kuds**'ü. Herevî'nin eseri esas alınarak yazılmış ama ondan daha geniş bir sûfî tabakâtıdır.
+7. **Zeyneddin Ahmed b. Abdüllatif ez-Zebîdî** (ö. 893/1488): **Tabakâtü'l-havâs ehli's-sıdk ve'l-ihlâs**'ı. Ekserisi Yemenli ya da Yemen'de medfun bulunan 300 kadar sûfînin terceme-i hal ve menkıbesine yer verir.
+8. **Abdülvehhâb eş-Şa'rânî** (ö. 973/1565): **et-Tabakâtü'l-kübrâ**'sı. 400 kadar zâhid ve sûfînin terceme-i hal ve menkıbesini ihtiva eder.
+9. **Abdurraûf el-Münâvî** (ö. 1031/1622): **el-Kevâkibü'd-dürriyye fî terâcimi's-sâdâti's-sûfiyye**'si. Müellif eserine Hz. Peygamber (s.a.s.)'le başlar. Arkasından dört halifeden itibaren sahâbî, tâbiîn ve tebe-i tâbiîn ile sonraki nesillerdeki zâhid ve sûfîleri alfabetik tasnifle tabakalar halinde anlatır. Son olarak toplam 902 velî ve sûfînin hal tercemesi ve görüşleri ile bazı kısa menkıbeleri anlatılır.
+10. **Yûsuf b. İsmâil en-Nebhânî** (ö. 1305/1887): **Câmiu kerâmâti'l-evliyâ**'sı. Sahâbeden başlayarak alfabetik sıraya göre son devirlere kadar toplam 1000 kadar velî ve sûfînin kerâmet ve menkıbelerini nakleden iki cildlik bir eserdir.
+11. **Ebü'l-Feyz el-Menûfî**: **Cemheretü'l-evliyâ**'sı. Tasavvuf hakkında genel bilgiler verir. Daha sonra Hz. Peygamber (s.a.s.)'den başlayarak sahâbe, tâbiîn, tebe-i tâbiîn ve diğer nesillerdeki zâhid ve sûfîlerden 118 şahsın terceme-i halini ve menkıbelerini anlatır.
+### Sayılarla tabakat kitapları
+| Eser | Müellif | Kapsam
+| Tabakâtü's-sûfiyye | Sülemî | 103 sûfî, beş tabaka (en eskisi)
+| Hilyetü'l-evliyâ | Ebû Nuaym | 700 kadar zâhid ve sûfî
+| Tezkiretü'l-evliyâ | Attâr | 97 zâhid ve sûfî (Farsça)
+| Tabakâtü'l-havâs | Zebîdî | 300 kadar sûfî (çoğu Yemenli)
+| et-Tabakâtü'l-kübrâ | Şa'rânî | 400 kadar zâhid ve sûfî
+| el-Kevâkibü'd-dürriyye | Münâvî | 902 velî ve sûfî (alfabetik)
+| Câmiu kerâmâti'l-evliyâ | Nebhânî | 1000 kadar velî (iki cilt)
+| Cemheretü'l-evliyâ | Menûfî | 118 şahıs
+* En eski sûfî tabakat kitabı Sülemî'nin Tabakâtü's-sûfiyye'sidir (103 sûfî, beş tabaka); Herevî'nin aynı adlı eseri onun Farsça tercemesidir.
+* İbnü'l-Cevzî'nin Sıfatü's-safve'si, Ebû Nuaym'ın Hilyetü'l-evliyâ'sının özetidir.
+* Câmî'nin Nefehâtü'l-üns'ü Herevî'nin eseri esas alınarak yazılmış, ondan daha geniş bir tabakattır.
+* Attâr'ın Tezkiretü'l-evliyâ'sı Farsçadır; Câfer Sâdık'tan başlar.
+
+## Tasavvuf Tarihinin Dönemleri
+### I. Zühd Dönemi
+¶ Bu dönem Asr-ı saadetle başlayan, tâbiîn ve tebe-i tâbiîn devrini ve ilk iki asrı içine alan, tasavvuf kavramının zuhuruna kadar olan dönemdir.
+### II. Tasavvuf Dönemi
+¶ Sûfî ve tasavvuf kavramlarının kullanılmaya ve ilk sûfî adlarının duyulmaya başladığı hicrî II. asrın sonundan, tarikatların zuhûr ettiği devre kadar olan üç, üçbuçuk asırlık bir dönemdir. Tasavvuf bu dönemde ortaya çıkmış, müessese haline gelmiş ve Cüneyd, Bâyezîd, Nûrî, Hallâc, Ebû Nasr es-Serrâc ve Gazzâlî gibi büyük sûfî ve mutasavvıflar bu dönemde yetişmiştir.
+### III. Tarîkat Dönemi
+¶ Tasavvuf müesseselerinin en güçlüsü olan tarikatların ortaya çıkarak sosyal hayatın bir parçası haline geldiği hicrî VI., milâdî XI. asırdan başlayarak, tasavvufî tefekkürün İbn Arabî gibi büyük temsilcilerinin yetiştiği; zaman zaman medrese-tekke çatışmalarının gündeme geldiği, şiir ve edebiyatta en değerli tasavvufî mahsullerin verildiği, günümüze kadar devam eden dönemdir.
+>> Zühd dönemi: Asr-ı saadetten hicrî II. asrın sonuna
+>> Tasavvuf dönemi: hicrî II. asrın sonundan tarikatların zuhuruna (üç, üçbuçuk asır)
+>> Tarîkat dönemi: hicrî VI. asırdan günümüze
+* Tasavvuf tarihi üç döneme ayrılır: zühd, tasavvuf ve tarîkat dönemi.
+* Tasavvuf dönemi yaklaşık üç, üçbuçuk asır sürer; Cüneyd, Bâyezîd, Nûrî, Hallâc, Serrâc ve Gazzâlî bu dönemde yetişti.
+
+## Hz. Peygamber'in Hayatında Zühd
+¶ İbn Abbâs'ın rivayetine göre, Peygamber (s.a.s.), peşpeşe birkaç gece aç sabahlar, hane halkı da çoğu zaman akşamları yiyecek birşey bulamazdı. Zaten ekmekleri arpa ekmeğiydi. Hz. Âişe anlatıyor: Dört ay geçerdi ki, Allah Rasûlünün karnı buğday ekmeğiyle doymuş olmazdı. Ebû Hüreyre ve Âişe'den gelen bir rivayette, aylar geçtiği halde Allah Rasûlü'nün evinde bir çorba pişmediği ve aile halkının hurma ve su ile beslendiği, bazan da sağmal hayvanları bulunan komşularının gönderdikleri sütü içtikleri rivayet edilir.
+
+## Ashâb-ı Kirâm'ın Zühdî Hayatı
+¶ Tasavvufun temelini teşkil eden Allah Rasûlü'nün ve ashâbının zühd hayatının esasları, daha çok kılık kıyafet, yeme-içme, barınma mekânı gibi dünya nimetlerine değer vermemek; zikir ve nâfile ibadetle meşgul olmak, ibadet ve tefekkür için tenha yerleri tercih etmek, Allah'a karşı bir teslimiyyet ve tevekkül içinde olmak şeklindeki rûhânî ve manevî fiillerle tevhid konusundaki sözler ve duygulardan oluşmaktadır.
+¶ Ebû Nasr Serrâc, dört büyük halifenin tasavvufî hayat içindeki yerleri konusunda şunları söylemektedir: "Dünyayı bütünüyle terkederek elinde, avucunda bulunan herşeyi Allah yolunda infak ile fakr-ı tammı seçenlerin imamı Hz. Ebû Bekir'dir. Dünyanın yarısından geçip, yarısını aile efradı ve akrabalarının hukukunu yerine getirmek için ayıranların önderi Hz. Ömer'dir. Dünyalık malı Allah için biriktiren veya Allah için biriktirmekten sarf-ı nazar eden, biriktirdiğini Allah için infak edip dağıtanların rehberi Hz. Osman'dır. Gönlünde bir dünya meyli duymayan, istemediği halde dünya kendisine doğru geldiğinde reddederek ondan kaçanların serveri İmam Ali'dir."
+| Halife | Serrâc'a göre temsil ettiği yol
+| Hz. Ebû Bekir | Her şeyi infak ederek fakr-ı tammı seçenlerin imamı
+| Hz. Ömer | Dünyanın yarısından geçip yarısını aile ve akraba hukukuna ayıranların önderi
+| Hz. Osman | Malı Allah için biriktirip Allah için infak edenlerin rehberi
+| Hz. Ali | Gönlünde dünya meyli olmayan, gelen dünyayı reddedenlerin serveri
+
+## Ashâb-ı Suffe ve Zühdî Hayat
+¶ Hilyetü'l-evliyâ adlı eserinde ashâb-ı suffeyi tanıtan Ebû Nuaym İsfahânî onlar hakkında şu görüşlere yer vermektedir: "Bunlar, Cenâb-ı Hakk'ın kendilerini fânî birşeye güvenmekten koruduğu; fânîye aldanmak yerine, Allah'ın emirlerine sarılmayı prensip haline getirmiş kimselerdi. Bu halleriyle dünyaya değer vermeyenlere örnek olmuşlardı. Aileleri ve malları bulunmadığı gibi, kendilerini Allah'ın zikrinden alıkoyacak bir ticaret ve meşgaleleri de yoktu. Dünya namına kaybettiklerine asla üzülmezler, ahiret namına kazandıklarına sevinmezlerdi."
+¶ Hz. Peygamber (s.a.s.), ashâb-ı suffeyi sever ve onlarla daima görüşürdü. Hattâ onlar etrafına toplanıp halka olunca, onlar kalkmadan kalkmaz, musafaha ettiğinde onlar çekmedikçe elini çekmezdi. Ashâbına da onlara hürmet ve hizmet edilmesini tavsiye ederdi. Ebû Hüreyre, Selmân-ı Fârisî, Suheyb-i Rûmî, Ebû Mûsâ el-Eş'arî ve Ebû Zer gibi ünlü sahâbîler hep ashâb-ı suffedendi.
+* Serrâc'a göre fakr-ı tammı seçenlerin imamı Hz. Ebû Bekir, dünyanın yarısından geçenlerin önderi Hz. Ömer'dir.
+* Ebû Hüreyre, Selmân-ı Fârisî, Suheyb-i Rûmî, Ebû Mûsâ el-Eş'arî ve Ebû Zer ashâb-ı suffedendir.
+
+## Tâbiîn Devri Zühd Hayatı
+¶ Özellikle **Hasan Basrî, Üveys el-Karenî ve Ömer b. Abdülazîz** önemlidir.
+- **Hasan Basrî** pek çok tarîkatın silsilesinde yer alması ve ilk tasavvufî düşüncenin sahibi sayılması dolayısıyla, tasavvuf tarihinde bir mekteptir.
+- Bu devrin farklı ve renkli diğer sîmâsı **Üveys el-Karenî**'dir. Üveys, tasavvuf tarihinde "Üveysîlik" meşrebinin sembolü olmuştur.
+- **Ömer b. Abdülazîz**, hulefâ-i râşidînin beşincisi sayıldığı gibi, ikinci asrın müceddidi kabul edilir. Emevî soyunun hilafeti saltanata çeviren ve dünyaya fazlaca rağbet eden halifeleri arasında Ömer b. Abdülazîz'in zâhidliği, takvâsı ve adil yönetimi, gerçekten dikkat çekecek bir noktadadır.
+: Üveysîlik = Zaman içinde, "bir mürşidden görüşmeden manevî yolla; rüya tarîkıyla feyz almanın" adı olmuştur.
+* Hasan Basrî pek çok tarîkatın silsilesinde yer alır ve ilk tasavvufî düşüncenin sahibi sayılır.
+* Üveysîlik: bir mürşidden görüşmeden, manevî yolla, rüya tarîkıyla feyz almak.
+* Ömer b. Abdülazîz hulefâ-i râşidînin beşincisi ve ikinci asrın müceddidi sayılır.
+
+## Hicrî İkinci Asrın Sonuna Kadar Zühdî Hayat
+¶ Bu dönem, Asr-ı saadetten sonra rûhânî ve manevî hayatın zühd şeklinden tasavvufa dönüşünceye kadar olan hazırlık, ya da **ikinci zühd dönemi**dir. Bu dönemde yaşayan âbid ve zâhidler genellikle daha sonraki mutasavvıfların selefleri sayılırlar. Bu dönemde yaşayan belli başlı zâhidler, başta Ebû Hâşim Sûfî (ö. 150/767) olmak üzere, Dâvûd et-Tâî (ö. 161/777), Râbiatü'l-Adeviyye (ö. 185/801), Fudayl b. İyâz (ö. 187/802), Şakîk-i Belhî (ö. 194/809) ve Ma'rûf-i Kerhî (ö. 200/815) gibi zâhidlerdir.
+¶ Tasavvuf ve sûfî kelimeleri, hicrî ikinci asrın yarısından sonra kullanılmaya başlanmıştır. Bu dönemde yetişen mutasavvıfların söz ve görüşleri tabakat kitaplarında yer almakla birlikte, eser yazan mutasavvıflardan eserleri bize ulaşabilenler pek azdır.
+
+## İlk İki Asırda Başlıca Zühd Mektepleri
+### Medine Mektebi
+¶ Zühd ve tasavvufun Kur'an ve sünnetten alınan temel esasları İslâm devletinin ilk başkenti olan Medine'de hayata yansımıştır. Bu durum, Emevîlerin başkenti Şam'a taşıdıkları yıllara kadar devam etti. Bu yıllarda Medine'de Saîd b. Müseyyeb (ö. 90/709) gibi zâhidler eksik değildi.
+### Kûfe Mektebi
+¶ Hz. Hüseyin'in şehadetinden sonra meydana gelen pişmanlık sebebiyle bu bölge insanlarından bir grup, üzüntü ve gözyaşı ile kendilerini zühd ve ibadete verdiler. **"Bekkâûn"** adıyla anılan bu gruba, pişmanlıkları sebebiyle **"Tevvâbûn"** adı da verilmiştir. Tâvûs b. Keysân, Saîd b. Cübeyr, Mansûr b. Ammâr, Câbir b. Hayyân ve Rebî' b. Haysem burada yetişen ilk zâhidlerdendir. İlk defa sûfî lakabıyla anılanlar genellikle Kûfe'den çıkmıştır. Ebû Hâşim Sûfî (ö. 150/767) Kûfelidir.
+### Basra Mektebi
+¶ Burada yetişen **Hasan Basrî**, İslâm'da kitap ve sünnete dayalı ehl-i sünnet anlayışını ilk sistemleştiren zâhid-sûfî olarak anılır. Basra mektebi Temîmoğullarına bağlı bulunduğundan, tenkid ve araştırma özelliği taşır. Basra mektebinin Hasan Basrî'den sonraki en ünlü isimleri, onun talebeleri olan Mâlik b. Dînâr ve Abdülvâhid b. Zeyd'dir. Basra'daki tasavvuf mektebi Hasan Basrî ve Râbia'nın önderliğinde iki türlü gelişme gösterdi.
+#### Korku ve Hüzün Ekolü
+¶ Bu ekolün kurucusu **Hasan Basrî**'dir. Tanıyanların "daima gözü yaşlı ve yüzü kederli" diye tarif ettiği Hasan Basrî, dünya ikbaline değer vermeyen ve dünyaya sırt çeviren bir zâhiddi. Zahidliği kadar tefekkür ve tezekküre dayalı bir tasfiyeyi benimsemişti.
+#### Sevgiye Dayalı Zühd Yolu
+¶ İlk temsilcisi **Râbia Adeviyye**'dir. Allah'ı zâtından dolayı severek dünyadan el-etek çekmek ve yalnız O'nun cemalini temâşâya gönül vermektir. Böylece Râbia sevgiyi ikiye ayırmış olmaktadır: **1.** İnsanı mâsiva ile meşgul eden sevgi; **2.** Allah'ı zâtı için sevmek. Râbia, Allah'a olan sevgisinden dolayı, ibadetlere mukabil cennet beklentisini, efendisine ücret karşılığı hizmet eden bir hizmetçi konumuna düşmek olarak görür. Çünkü sevgi ve aşk, sevgiliden karşılık beklemeye mânidir.
+### Horasan Mektebi
+¶ Horasan tasavvufunun tasavvuf tarihinde önemli bir yeri vardır. İbrâhim b. Edhem (ö. 161/777), Fudayl b. İyâz (ö. 187/802), Şakîk-i Belhî (ö. 194/809) bu bölgeden yetişen ilk zâhidlerdir. Horasan zâhidleri **"tevekkül"** konusundaki fikirleriyle farklı bir tablo sergilemişlerdir. Onlar tevekkülü "Allah'ın vaadine karşı nefsin tam bir itmi'nan içinde olması" şeklinde yorumlamışlardır. Daha sonraki yıllarda Nişabur ekolüyle "melâmet ve fütüvvet" konularına ağırlık verecek olan bu ekol, "rızâ"nın makam veya hal olması gibi bir tartışma ile makamı hal olarak savunup Bağdad ekolünden ayrılmıştır.
+### Zühd mekteplerinin karşılaştırması
+| Mektep | Öne çıkan isimler | Ayırıcı özellik
+| Medine | Saîd b. Müseyyeb | Kur'an ve sünnet esaslarının ilk yansıdığı yer
+| Kûfe | Tâvûs b. Keysân, Saîd b. Cübeyr, Ebû Hâşim Sûfî | Bekkâûn / Tevvâbûn; ilk "sûfî" lakabı
+| Basra | Hasan Basrî, Râbia Adeviyye | Korku-hüzün ekolü ve sevgiye dayalı zühd
+| Horasan | İbrâhim b. Edhem, Fudayl b. İyâz, Şakîk-i Belhî | Tevekkül; rızâyı hal sayma
+* İlk iki asrın zühd mektepleri: Medine, Kûfe, Basra ve Horasan.
+* Kûfe'de Hz. Hüseyin'in şehadetinden sonra pişmanlıkla zühde yönelenlere "Bekkâûn" ve "Tevvâbûn" dendi; ilk "sûfî" lakabıyla anılanlar genellikle Kûfelidir.
+* Hasan Basrî kitap ve sünnete dayalı ehl-i sünnet anlayışını ilk sistemleştiren zâhid-sûfîdir; korku ve hüzün ekolünün kurucusudur.
+* Sevgiye dayalı zühdün ilk temsilcisi Râbia Adeviyye'dir; ibadete karşılık cennet beklemeyi ücretli hizmetçiliğe benzetir.
+* Horasan zâhidleri tevekkülü "Allah'ın vaadine karşı nefsin tam itmi'nanı" diye yorumlar; rızâyı hal sayıp Bağdad ekolünden ayrılır.

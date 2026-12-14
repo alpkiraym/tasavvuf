@@ -1,0 +1,547 @@
+# El ile hazırlanmış sorular. Biçim: ? ünite | soru / + doğru / - çeldirici / = açıklama
+? 1 | Aşağıdakilerden hangisi tasavvuf ile mistisizm arasındaki farklardan biri değildir?
++ Tasavvufta manevî tecrübe yoktur, mistisizmde vardır
+- Mistisizmde ıstırap önem taşır, tasavvufta taşımaz
+- Mistik sadece vecd ehlidir, sûfî hem vecd ehli hem ilim talibidir
+- Tasavvufta sohbet esastır, mistisizmde sohbet yoktur
+= Hem mistisizm hem tasavvuf hakikati keşf, zevk ve manevî tecrübe ile kavramaya çalışır. Farklar; ıstırabın önemi, terbiye metotlarının zenginliği, ferdî gayret, vecd-ilim ilişkisi, sohbet ve gaye konusundadır.
+? 1 | Cibrîl hadîsindeki kavramlardan hangisi tasavvufun konusu olmuştur?
++ İhsan
+- İslâm
+- Îman
+- Kader
+= Cibrîl hadîsindeki İslâm fıkhın, îman akâid ve kelâmın, ihsan ise tasavvufun konusu olmuştur. İhsan, kişinin Allah'ı görüyormuşçasına kulluk etmesidir.
+? 1 | "Sûfî" kelimesinin kökü olarak en çok kabul gören kelime hangisidir?
++ Yün anlamındaki sûf
+- Ashâb-ı suffenin suffesi
+- Duruluk anlamındaki safâ
+- Yunanca sofia
+= En çok hüsn-i kabul gören kök yün anlamına gelen "sûf"tur; Serrâc da bu görüştedir. Suffe tevcihi anlamca doğru sayılabilse de nisbeti "suffî" olacağından dilbilgisi açısından doğru değildir.
+? 1 | "Tasavvuf sulhü olmayan bir cenktir." tarifi kime aittir ve tasavvufu hangi yönüyle tanımlar?
++ Cüneyd-i Bağdâdî; tezkiye ve nefsle mücâhede yönüyle
+- Ma'rûf-i Kerhî; zühd yönüyle
+- Ebû Bekir Kettânî; güzel ahlâk yönüyle
+- Ebû Sehl Su'lûkî; teslimiyet yönüyle
+= Cüneyd bu sözüyle tasavvufu nefsi eğitmek için kullandığı usuller açısından, tezkiye ve nefsle mücâhede olarak tanımlamıştır.
+? 1 | Aşağıdaki eser–müellif eşleştirmelerinden hangisi yanlıştır?
++ Kûtü'l-kulûb – Kelâbâzî
+- el-Luma' – Serrâc
+- Keşfü'l-mahcûb – Hucvirî
+- Avârifü'l-maârif – Sühreverdî
+= Kûtü'l-kulûb Ebû Tâlib Mekkî'nin eseridir; Kelâbâzî'nin eseri et-Taarruf'tur.
+? 1 | Tasavvufun özellikleriyle ilgili hangisi yanlıştır?
++ Tasavvufa dair kitapları okuyarak sûfî olunabilir
+- Manevî tecrübe ile anlaşılan hâl ilmidir
+- Mâ-verâe'l-akl, yani akıl-üstü bir ilimdir
+- Mürşidin Hz. Peygamber'e ulaşan kesiksiz bir silsilesi bulunmalıdır
+= Tasavvuf kitabî bir ilim değildir; tasavvufa dair kitapları okuyarak sûfî olunmaz. Tatbikî bir ilim olduğundan mürşid terbiyesinde öğrenilir.
+? 2 | İlk tasavvufî hadis şerhi sayılan eser hangisidir?
++ Hakîm Tirmizî'nin Nevâdirü'l-usûl'ü
+- Kelâbâzî'nin Bahrü'l-fevâid'i
+- Sadreddin Konevî'nin Şerhu hadîs-i erbaîn'i
+- İbn Ebî Cemre'nin Behcetü'n-nüfûs'u
+= Hadislerin işârî üslûpta şerhi çığırını açanların başında Hakîm Tirmizî gelir; onun Nevâdirü'l-usûl'ü ilk tasavvufî hadis şerhi sayılabilir.
+? 2 | Aşağıdakilerden hangisi işârî tefsir değildir?
++ Hilyetü'l-evliyâ
+- Hakâiku't-tefsîr
+- Letâifü'l-işârât
+- Rûhu'l-beyân
+= Hilyetü'l-evliyâ Ebû Nuaym'ın sûfî tabakatı türündeki eseridir. Diğerleri Sülemî, Kuşeyrî ve Bursalı İsmâil Hakkı'nın işârî tefsirleridir.
+? 2 | Fıkıh ve tasavvufun izlediği yollarla ilgili hangisi doğrudur?
++ Fıkıh akıl ile istinbat ve burhan, tasavvuf manevî tecrübe ve mükâşefe yolunu izler
+- Fıkıh keşf ve ilham, tasavvuf akıl yolunu izler
+- İkisinin kaynakları farklıdır
+- Tasavvuf yalnızca hikmet-i teşrî ile ilgilenir
+= Fıkıh ve tasavvuf konuları itibarıyla aynı, kaynakları Kur'an ve sünnettir; ancak fıkıh akıl ile istinbat ve burhan, mutasavvıflar manevî tecrübe ve mükâşefe yolunu izler.
+? 2 | Türkçenin tasavvuf edebiyatı dili olması hangi asırdan itibarendir?
++ Hicrî VIII. asır
+- Hicrî IV. asır
+- Hicrî II. asır
+- Hicrî VI. asır
+= İlk asırlarda dil Arapça idi; hicrî IV. asırdan itibaren Farsça, VIII. asırdan itibaren Türkçe tasavvuf edebiyatı dili olmuştur.
+? 2 | Hangi tarikat dışında tarikatlar genellikle mûsikîye sıcak bakmıştır?
++ Nakşibendiyye
+- Mevleviyye
+- Kâdiriyye
+- Halvetiyye
+= Mûsikî özellikle Mevlevî tekkelerinde ilgi görmüş; Nakşibendîlerin dışında tarikatlar genellikle bu konuya sıcak bakmıştır.
+? 2 | Tekke edebiyatıyla ilgili hangisi doğrudur?
++ Hece vezniyle ve sanat endişesinden uzak söylenmiştir
+- Aruz vezniyle ve sanatkârâne üslûpla yazılmıştır
+- Başlıca temsilcileri Fuzûlî ve Bâkî'dir
+- Yalnız Farsça eserlerden oluşur
+= Tekke edebiyatı hece vezniyle, sanat endişesinden uzak söylenmiştir; başında Yesevî, Yunus Emre, Eşrefoğlu, Hacı Bayram gelir. Aruz ve sanatkârâne üslûp divan edebiyatının özelliğidir.
+? 3 | En eski sûfî tabakat kitabı hangisidir?
++ Sülemî'nin Tabakâtü's-sûfiyye'si
+- Ebû Nuaym'ın Hilyetü'l-evliyâ'sı
+- Attâr'ın Tezkiretü'l-evliyâ'sı
+- Şa'rânî'nin et-Tabakâtü'l-kübrâ'sı
+= Sülemî'nin Tabakâtü's-sûfiyye'si en eski sûfî tabakat kitabıdır; sûfîleri beş tabakada ele alır, 103 sûfîyi anlatır.
+? 3 | Ebû Nuaym'ın Hilyetü'l-evliyâ'sının değişik bir tasnifle yapılmış özeti hangisidir?
++ Sıfatü's-safve
+- Nefehâtü'l-üns
+- Cemheretü'l-evliyâ
+- el-Kevâkibü'd-dürriyye
+= İbnü'l-Cevzî'nin Sıfatü's-safve'si, Hilyetü'l-evliyâ'nın değişik bir tasnifle yapılmış özetidir.
+? 3 | Serrâc'a göre "dünyanın yarısından geçip yarısını aile ve akraba hukukuna ayıranların önderi" kimdir?
++ Hz. Ömer
+- Hz. Ebû Bekir
+- Hz. Osman
+- Hz. Ali
+= Serrâc'a göre fakr-ı tammı seçenlerin imamı Hz. Ebû Bekir, dünyanın yarısından geçenlerin önderi Hz. Ömer, Allah için biriktirip infak edenlerin rehberi Hz. Osman, gelen dünyayı reddedenlerin serveri Hz. Ali'dir.
+? 3 | "Bir mürşidden görüşmeden manevî yolla, rüya tarîkıyla feyz almak" anlamına gelen meşrep hangisidir?
++ Üveysîlik
+- Melâmet
+- Fütüvvet
+- Kalenderîlik
+= Üveys el-Karenî tasavvuf tarihinde Üveysîlik meşrebinin sembolü olmuştur; Üveysîlik görüşmeden, rüya yoluyla feyz almanın adıdır.
+? 3 | Hz. Hüseyin'in şehadetinden sonra pişmanlıkla zühde yönelen ve "Bekkâûn", "Tevvâbûn" diye anılan grup hangi mektebe aittir?
++ Kûfe
+- Basra
+- Medine
+- Horasan
+= Kûfe'de Hz. Hüseyin'in şehadetinden sonra pişmanlık sebebiyle zühd ve ibadete yönelenlere Bekkâûn ve Tevvâbûn denmiştir. İlk defa sûfî lakabıyla anılanlar da genellikle Kûfelidir.
+? 3 | Sevgiye dayalı zühd yolunun ilk temsilcisi kimdir?
++ Râbia Adeviyye
+- Hasan Basrî
+- Fudayl b. İyâz
+- Şakîk-i Belhî
+= Basra'da Hasan Basrî korku ve hüzün ekolünü, Râbia Adeviyye sevgiye dayalı zühd yolunu temsil eder. Râbia ibadete karşılık cennet beklemeyi ücretli hizmetçiliğe benzetir.
+? 3 | Tevekkülü "Allah'ın vaadine karşı nefsin tam bir itmi'nan içinde olması" diye yorumlayan zühd mektebi hangisidir?
++ Horasan
+- Medine
+- Kûfe
+- Basra
+= Horasan zâhidleri (İbrâhim b. Edhem, Fudayl b. İyâz, Şakîk-i Belhî) tevekkül konusundaki bu yorumlarıyla farklı bir tablo sergilemişlerdir.
+? 4 | Hicrî III–IV. asır tasavvuf mektepleri ile öne çıkardıkları konu eşleştirmelerinden hangisi yanlıştır?
++ Şam – Tevhid ve aşk
+- Nişabur – Fütüvvet ve melâmet
+- Mısır – Ma'rifet ve muhabbet
+- Bağdad – Tevhid ve aşk
+= Şam mektebi açlık ve gece ibadetini öne çıkarır; tevhid ve aşk Bağdad mektebinin konusudur.
+? 4 | "Sahv ve temkin"in mümessili sayılan mutasavvıf kimdir?
++ Cüneyd-i Bağdâdî
+- Bâyezîd-i Bistâmî
+- Hallâc-ı Mansûr
+- Yahyâ b. Muâz
+= Sekr ve manevî sarhoşluğu önde tutan Bâyezîd-i Bistâmî'ye mukabil Cüneyd sahv ve temkinin mümessilidir; onun yoluna Cüneydiyye denir.
+? 4 | "Fenâ ve bekâ" kavramından ilk defa bahseden yol hangisidir?
++ Harrâziyye
+- Hafîfiyye
+- Seyyâriyye
+- Sehliyye
+= Ebû Saîd el-Harrâz'ın yolu Harrâziyye fenâ ve bekâ kavramından ilk defa bahsetmiştir. Hafîfiyye gaybet ve huzur, Seyyâriyye cem' ve tefrika, Sehliyye nefsle mücâhede esasına dayanır.
+? 4 | Ma'rûf-i Kerhî'ye göre sevgi nasıldır?
++ Vehbîdir; makam değil haldir
+- Kesbîdir; makamdır
+- Hem kesbî hem kalıcıdır
+- Akılla elde edilen bir bilgidir
+= Ma'rûf-i Kerhî sevginin Hakk vergisi (vehbî) olduğunu, insanlardan öğrenilecek (kesbî) bir konu olmadığını, dolayısıyla makam değil hal olduğunu ifade etmiştir.
+? 4 | Dârânî'nin tasnifine göre ehlü'l-leylin en üst derecesi hangisidir?
++ Okuduğunu düşünüp hayrete düşerek sayha etmeye mecali kalmayanlar
+- Düşünerek okuyan ve ağlayanlar
+- Düşününce cezbelenip sayha edenler
+- Gece ibadetini terk etmeyenler
+= Dârânî ehlü'l-leyli üç derecede tasnif eder; üçüncüsü okuduğunu düşünen, şaşkınlık ve hayrete düşerek sayha etmeye mecali kalmayanlardır.
+? 4 | Ahmed Gazzâlî'nin tasavvuf anlayışı ağabeyi İmam Gazzâlî'ninkinden hangi yönüyle ayrılır?
++ Aşk, vecd ve cezbeye önem verir
+- Kelâm ve felsefeye ağırlık verir
+- Şer'î hükümleri esas alır
+- Melâmeti savunur
+= İmam Gazzâlî marifet, ilim ve şer'î hükümlerle ahlâka önem verirken kardeşi Ahmed Gazzâlî aşk, vecd ve cezbeye önem veren bir anlayışa sahiptir.
+? 5 | Tasavvuf tarihinde dönüm noktası sayılan ve onun sistemleştirdiği ehl-i sünnet tasavvufundan sonra tarikatlar dönemi başlayan şahsiyet kimdir?
++ Gazzâlî
+- İbn Arabî
+- Cüneyd
+- Kuşeyrî
+= Gazzâlî'nin geliştirip sistematize ettiği ehl-i sünnet tasavvufu ondan sonra müessese bazında faaliyete geçti; XII. ve sonraki asırlar tasavvufun tarikat şeklinde müesseseleştiği çağlardır.
+? 5 | Âşıkpaşazâde'nin dört grupta tasnif ettiği Rum erenlerinden hangisi fütüvvetin seyfî kolu sayılır?
++ Gâziyân-ı Rûm
+- Abdalân-ı Rûm
+- Ahiyân-ı Rûm
+- Bâciyân-ı Rûm
+= Âşıkpaşazâde Rum erenlerini Abdalân, Ahiyân, Bâciyân ve Gâziyân-ı Rûm diye dörde ayırır; Gâziyân-ı Rûm fütüvvetin seyfî kolu olarak mütalaa edilebilir.
+? 5 | Ekberiyye Osmanlı ülkesine kim vasıtasıyla gelmiştir?
++ Dâvûd-i Kayserî
+- Molla Fenârî
+- Emir Sultan
+- Somuncu Baba
+= Ekberiyye Osmanlı ülkesine Dâvûd-i Kayserî vasıtasıyla gelmiş, Şemseddin Molla Fenârî ile gelişmiştir.
+? 5 | İbn Arabî'yi fetvasıyla aklayan Osmanlı şeyhülislamı kimdir?
++ İbn Kemal
+- Ebussuûd Efendi
+- Molla Fenârî
+- Zenbilli Ali Efendi
+= Yavuz'un Mısır seferinde kabrini ziyaret ettiği İbn Arabî'yi Şeyhülislâm İbn Kemal fetvasıyla aklamış, bundan sonra vahdet-i vücûd fikri yaygınlaşmıştır.
+? 5 | 1826'da Yeniçeri ocağı kaldırılınca Bektaşî tekkelerinin şeyhliklerine hangi tarikatlardan halifeler tayin edilmiştir?
++ Nakşî, Kādirî ve Mevlevî
+- Halvetî, Celvetî ve Rifâî
+- Bayramî, Melâmî ve Şâzelî
+- Sühreverdî, Çiştî ve Yesevî
+= Yeniçeri ocağının kaldırılması üzerine Bektaşî tekkeleri kapatılmış, şeyhliklerine Nakşî, Kādirî ve Mevlevî halifeler tayin edilmiştir.
+? 5 | XVI–XIX. asırlarda tasavvufta seviyenin düşmesine yol açan gelişme hangisidir?
++ Şeyhliğin "yoldan gelme" yerine "belden gelme"ye göre olması
+- Meclis-i meşâyıhın kurulması
+- Tekke çevrelerinde neşriyat yapılması
+- İbn Arabî'nin aklanması
+= Başlıca tasavvufî olaylardan biri şeyhliğin "yoldan gelme"ye göre değil "belden gelme"ye göre olmasıdır; bu durum seviyenin düşmesine yol açmıştır.
+? 6 | Makam ve hâl ile ilgili hangisi doğrudur?
++ Makam kesbî ve kalıcı, hâl vehbî ve geçicidir
+- Makam vehbî ve geçici, hâl kesbî ve kalıcıdır
+- Makamların ilki rıza, sonuncusu tevbedir
+- Hâl sahibi mücâhedesiyle kâimdir
+= Makam çalışarak elde edildiği için kesbî ve kalıcıdır; hâl Allah'ın lütfu olduğu için vehbîdir ve kalıcı değildir. Makamların ilki tevbe, sonuncusu rızadır.
+? 6 | "Dünyalıklardan ibadete kuvvet olacak kadar olanıyla yetinmek (kifâf-ı nefs)" vera'ın hangi derecesidir?
++ Vera'-ı sıddîkıyân
+- Vera'-ı udûl
+- Vera'-ı sulehâ
+- Vera'-ı müttekıyân
+= Vera'ın dört derecesinden sonuncusu olan vera'-ı sıddîkıyân, dünyalıklardan ibadete kuvvet olacak kadarıyla yetinmektir.
+? 6 | Zâhirde tevbe ile düzelmeye başlayan nefisle birlikte sırrın da salâha dönmesine ne denir?
++ İnâbe
+- Murâkabe
+- Riyâzat
+- Bey'at
+= İnâbe, zâhirde tevbe ile düzelmeye başlayan nefs ile birlikte sırrın da salâha dönmesidir.
+? 6 | Mutasavvıflara göre fâsık ve günahkârlarla sohbet mürid için neye benzer?
++ Mikrop
+- İlaç
+- Gıda
+- Zehir
+= Şeyhle sohbet ilaç, ihvanla sohbet gıda, fâsıklarla sohbet mikrop, kâfir, mülhid ve zındıklarla sohbet zehir gibidir.
+? 6 | Mücâhede ve riyâzatın genellikle kabul edilen üç esası hangisinde doğru verilmiştir?
++ Az yemek, az uyumak, az konuşmak
+- Halvet, zikir, sohbet
+- Tevbe, sabır, şükür
+- Çile, semâ, âyin
+= Nefs tezkiyesi için yapılan mücâhede ve riyâzatın üç esası açlık ve az yemek (kıllet-i taâm), az uyumak (kıllet-i menâm) ve az konuşmaktır (kıllet-i kelâm).
+? 6 | Nakşbendîlerde "Halvet der-encümen" diye ifade edilen kavram hangisidir?
++ Celvet
+- Halvet
+- Uzlet
+- Çile
+= Celvet, halvetten çıkıp ilâhî sıfatlarla bezenmiş olarak halk arasına karışmaktır; Nakşbendîlerde "halvet der-encümen", yani "El karda gönül Yâr'da" diye ifade edilir.
+? 6 | Zünnûn Mısrî'ye göre ârifin en önemli sıfatı nedir?
++ İstikamet
+- Kerâmet
+- Cezbe
+- Sekr
+= Zünnûn ârifin üç alâmetini sayar; ârifin en önemli sıfatı istikamettir. "Kuldan beklenen kerâmet değil, istikamettir."
+? 7 | Aşağıdaki çiftlerin oluş sırası hangisinde doğru verilmiştir?
++ Havf-recâ → kabz-bast → heybet-üns
+- Kabz-bast → havf-recâ → heybet-üns
+- Heybet-üns → kabz-bast → havf-recâ
+- Havf-recâ → heybet-üns → kabz-bast
+= Kabz ve bast havf ve recâdan sonra meydana gelir; heybet ve üns ise kabz ve bastın üstünde iki haldir.
+? 7 | Seyr u sülûkteki eğitim sürecine göre fenâ çeşitlerinin sırası hangisidir?
++ Fenâ fi'l-ihvân → fenâ fi'ş-şeyh → fenâ fi'r-Rasûl → fenâ fillâh
+- Fenâ fi'ş-şeyh → fenâ fi'l-ihvân → fenâ fillâh → fenâ fi'r-Rasûl
+- Fenâ fi'r-Rasûl → fenâ fi'ş-şeyh → fenâ fi'l-ihvân → fenâ fillâh
+- Fenâ fillâh → fenâ fi'r-Rasûl → fenâ fi'ş-şeyh → fenâ fi'l-ihvân
+= Sâlik önce ihvanın arzularını kendininkinin önüne koyar, sonra iradesini şeyhinde, ardından Hz. Peygamber'in şahsında yok eder; en sonunda Allah'ın sıfatlarıyla bezenir.
+? 7 | Kur'an'daki yakîn kavramlarından hangisi "tarikat" olarak değerlendirilmiştir?
++ Ayne'l-yakîn
+- İlme'l-yakîn
+- Hakka'l-yakîn
+- İkan
+= İlme'l-yakîn şeriat, ayne'l-yakîn tarikat, hakka'l-yakîn hakikat ve ma'rifet olarak değerlendirilmiştir.
+? 7 | "Hakikat ehline geceleyin gelen ilhamlar"a ne ad verilir?
++ Tavârık
+- Levâih
+- Levâmi'
+- Havâtır
+= Levâih zuhura gelir gelmez kaybolan tecelli nuru, tavârık geceleyin gelen ilhamlar, levâmi' başlangıçtaki sâliklere zâhir olan göz kamaştırıcı doğuşlardır.
+? 7 | Bir tarife göre mûcize ve kerâmetler hangi kavramla ifade edilir?
++ Cem'
+- Fark
+- Mahv
+- Sahv
+= Bir başka tarife göre cem' olağanüstü fiiller, fark olağan fiillerdir; buna göre mûcize ve kerâmetler cem', yaratıkların fiilleri farktır.
+? 7 | Muhâdara ile müşâhede arasındaki ilişki nedir?
++ Müşâhede muhâdaranın ileri derecesidir
+- Muhâdara müşâhedenin ileri derecesidir
+- İkisi aynı anlamdadır
+- Müşâhede yalnız rüyada olur
+= Muhâdara sâlikin kalbinin Allah'ın esmâsından aldığı feyizle Hakk'ın huzurunda olması; ileri derecesi olan müşâhede ise Hakk'ın kalpte hazır olmasıdır.
+? 8 | Tekke ve tarikat âdâbına dair yazılan ilk eser hangisidir?
++ Ebü'n-Necîb Sühreverdî'nin Âdâbü'l-mürîdîn'i
+- Ömer Sühreverdî'nin Avârifü'l-maârif'i
+- Kuşeyrî'nin er-Risâle'si
+- Abdülkādir Geylânî'nin el-Gunye'si
+= Tekke ve tarikat âdâbına dair ilk eser Ebü'n-Necîb (Abdülkāhir) Sühreverdî'nin Âdâbü'l-mürîdîn'idir.
+? 8 | Aşk ve muhabbet ehlinin yolu olan, aşk, vecd ve coşku ile girilen tarik hangisidir?
++ Şuttâr
+- Ahyâr
+- Ebrâr
+- Melâmet
+= Genel tasnife göre ahyâr amel ve ibadet, ebrâr tasfiye ve mücâhede, şuttâr aşk ve muhabbet ehlinin yoludur.
+? 8 | Rûhânî tarikatlarla ilgili hangisi yanlıştır?
++ Nefs için yedi perde esas alınır
+- Çile yoktur
+- Zikir hafîdir
+- Silsile genellikle Hz. Ebû Bekir'e ulaşır
+= Nefs için yedi perdenin esas alınması nefsânî tarikatların özelliğidir. Rûhânî tarikatlarda çile yoktur, zikir hafîdir, silsile Hz. Ebû Bekir vasıtasıyla Hz. Peygamber'e ulaşır.
+? 8 | "Kulun Allah'tan, Allah'ın kuldan râzı olduğu makam" nefsin hangi mertebesidir?
++ Nefs-i merdıyye
+- Nefs-i râdıye
+- Nefs-i mutmainne
+- Nefs-i kâmile
+= Nefs-i râdıye kazâ hükümlerine rıza gösteren nefstir; nefs-i merdıyyede rıza Allah ile kul arasında müşterek bir vasıftır.
+? 8 | Kâdiriyye'yi Anadolu'ya ilk getiren ve tarikatta "Pîr-i sânî" diye anılan kimdir?
++ Eşrefoğlu Rûmî
+- Hacı Bayram Velî
+- Seyyid Yahyâ-yı Şirvânî
+- Akşemseddin
+= Kâdiriyye'yi Anadolu'ya ilk getiren, Hacı Bayram Velî'nin damadı Eşrefoğlu Rûmî'dir; Müzekki'n-nüfûs adlı eseriyle tanınır.
+? 8 | Mevlevîlikle ilgili hangisi yanlıştır?
++ Otuzdan fazla şubesi vardır
+- Çile 1001 gündür
+- Şeyhlerine "Çelebi" denir
+- Veled ve Şems kolu diye meşreb farkını gösteren bir tasnif vardır
+= Mevlevîlik diğer tarikatlardan farklı olarak şubesi olmayan bir tarikattır. Otuzdan fazla şubesi olan Halvetiyye'dir.
+? 8 | Nakşbendîliğin on bir esasını tanzim eden kimdir?
++ Abdülhâlik Gucdüvânî
+- Bahâeddin Nakşbend
+- İmâm-ı Rabbânî
+- Mevlânâ Hâlid-i Bağdâdî
+= Nakşbendîliğin on bir esası (vukûf-ı zamânî, hûş der-dem, halvet der-encümen vb.) Abdülhâlik Gucdüvânî tarafından tanzim edilmiştir.
+? 8 | Bir Türk tarafından Anadolu topraklarında kurulan ilk tarikat hangisidir?
++ Bayramiyye
+- Bektaşiyye
+- Yeseviyye
+- Celvetiyye
+= Hacı Bayram Velî'nin kurduğu Bayramiyye bir Türk tarafından Anadolu'da kurulan ilk tarikattır; Halvetiyye ile Nakşibendiyye prensiplerini birleştirir.
+? 8 | Âyin ve zikir sırasında şiş vurmak, ateşe girmek gibi "burhân" denilen havârık gösteren tarikat hangisidir?
++ Rifâiyye
+- Kâdiriyye
+- Bedeviyye
+- Çiştiyye
+= Rifâîler siyah sarık sarar, zikirde def ve bendir çalar; "burhân" dedikleri şiş vurmak, ateşe girmek ve cam çiğnemek gibi havârık izhar ederler.
+? 9 | İlk ribat kim tarafından ve nerede kurulmuştur?
++ Abdülvâhid b. Zeyd tarafından Abadan'da
+- Hasan Basrî tarafından Basra'da
+- İbrâhim b. Edhem tarafından Belh'te
+- Ebû Hâşim Sûfî tarafından Remle'de
+= İlk ribat 150/767 yılında Hasan Basrî'nin müridlerinden Abdülvâhid b. Zeyd tarafından Abadan'da kurulmuştur.
+? 9 | Büyük ve merkezî tekkeler için kullanılan, ayrıca saltanat merkezi anlamına da gelen tabir hangisidir?
++ Âsitâne
+- Zâviye
+- Ribat
+- Hankâh
+= Âsitâne Farsça eşik ve dergâh demektir; büyük ve merkezî tekkeler için kullanılır, eskiden İstanbul'u da ifade ederdi.
+? 9 | Modern eğitimde "örnek olma yoluyla eğitim" diye adlandırılan tekke eğitimi hangisidir?
++ Hal ile eğitim
+- Sözlü eğitim
+- Yazılı eğitim
+- Tatbikî eğitim
+= Hal ile eğitimde şeyh talimat yağdırmaz; edeb ve ahlâkıyla, haliyle, tavrıyla, sesiyle ve nefesiyle müridlerine örnek olur (üsve-i hasene).
+? 9 | Fütüvvetin kolları ile bağlandıkları sahabîler hangisinde doğru eşleştirilmiştir?
++ Kavlî kol – Hz. Ebû Bekir; seyfî kol – Hz. Ali
+- Kavlî kol – Hz. Ali; seyfî kol – Hz. Ömer
+- Kavlî kol – Hz. Osman; seyfî kol – Hz. Ebû Bekir
+- Kavlî kol – Hz. Ömer; seyfî kol – Hz. Ali
+= Fütüvvet hareketi zamanla seyfî ve kavlî olmak üzere iki kola ayrılmış; kavlî kol Hz. Ebû Bekir'e, seyfî kol Hz. Ali'ye bağlanmıştır.
+? 9 | Tarikatta yolu tamamlayan "vâsıl"ın ahîlikteki karşılığı nedir?
++ Şeyh
+- Yiğit
+- Ahî
+- Kalfa
+= Tarikatta yolun başında olan tâlib/mürid ahîlikte yiğit, yolda ilerleyen sâlik ahîlikte ahî, yolu tamamlayan vâsıl ahîlikte şeyhtir.
+? 10 | Gazzâlî'nin "Lâ mevcûde illâ Hû" ibaresi nasıl değerlendirilmiştir?
++ Adı konmamış bir vahdet-i vücûd
+- Panteizmin ilk ifadesi
+- Vahdet-i şühûdun temeli
+- Felsefî bir delil
+= Gazzâlî varlığın birliği konusunda ilk mutasavvıfların yolunu izlemiş, sonraki vahdet-i vücûdculara öncülük etmiştir; bu ibare adı konmamış bir vahdet-i vücûddur.
+? 10 | İbn Arabî'ye göre eşyanın "Allah'ın ilminde sabit olan yoklar" şeklindeki hakikatlerine ne denir?
++ Âyân-ı sâbite
+- Taayyün-i hâricî
+- Hazarât-ı hams
+- Vücûd-ı mahz
+= Âyân-ı sâbite dış âlemdeki eşyanın Allah'ın ilmindeki hakikatleridir; hariçte mevcud değildir.
+? 10 | Hazarât-ı hamsta "ne isim, ne sıfat, ne de sıfatlanan" bulunan mertebe hangisidir?
++ Lâhût âlemi
+- Ceberût âlemi
+- Melekût âlemi
+- Nâsût âlemi
+= Birinci mertebe olan lâhût âlemi gayb-ı mutlak mertebesidir; Allah Teâlâ henüz isim ve sıfatlar dairesine inmemiştir.
+? 10 | Vahdet-i vücûd ile panteizmin farkıyla ilgili hangisi yanlıştır?
++ Vahdet-i vücûda göre eşyanın kendisi bizzat Hakk'tır
+- Vahdet-i vücûd kitap ve sünnete, panteizm duyu ve akla dayanır
+- Vahdet-i vücûdda insan fiillerinin kâsibi ve sorumludur
+- Panteizmi anlamak için zekâ-yı tabiî kâfidir
+= Vahdet-i vücûda erenler eşyanın hakikatinin Hakk olduğunu söyler, eşyanın kendisinin Hakk olduğunu söylemez. Eşyanın zatının da Hakk olduğuna inanan panteistlerdir.
+? 10 | İmâm-ı Rabbânî vahdet-i şühûdu hangi misalle açıklar?
++ Güneş doğunca yıldızların görünmemesi
+- Ayna ile yansıması
+- Deniz ile dalgaları
+- Ağaç ile gölgesi
+= Güneş ışığı çıkınca yıldızlar görünmez ama yok olmuş değillerdir; vahdet-i şühûdda sâlik diğer varlıkları görmese de yok olduklarını iddia etmez.
+? 10 | Mutasavvıflara göre ruh hangi durumda "kalb" adını alır?
++ İman özelliklerine sahip olunca
+- Şehvet galip gelince
+- Haram şehveti yenince
+- Bedenden ayrılınca
+= Ruhta şehvet galip gelince nefs, ruh haram şehveti yenince akıl, iman özelliklerine sahip olunca kalb adını alır.
+? 10 | Fuâd ile ilgili hangisi doğrudur?
++ Kalbin ortasındadır; marifet, havâtır ve rü'yet mahallidir
+- Vesvese ve âfetin giriş yeridir
+- Hakîm Tirmizî'de tevhid nurunun kaynağıdır
+- Sol memenin altındaki et parçasıdır
+= Sadr vesvesenin giriş yeri, kalb sadrın içi, fuâd kalbin ortası (marifet, havâtır ve rü'yet mahalli), lübb ise Hakîm Tirmizî'de tevhid nurunun kaynağıdır.
+? 11 | Kerâmetin gizliliği esas olduğundan sûfîler onu nasıl tanımlamıştır?
++ Hayzü'r-ricâl
+- İstidrâc
+- Mekr
+- Burhân
+= Kerâmetin gizliliği esas olduğundan sûfîler kerâmeti "hayzü'r-ricâl" olarak tanımlamışlardır. İnançsızlarda görülen olağanüstü hallere istidrâc, sihir veya mekr denir.
+? 11 | "Rüyayı bırak, rü'yete bak" diyerek rüyaya pek itibar etmeyenler kimlerdir?
++ Nakşbendîler ve Melâmîler
+- Halvetîler ve Celvetîler
+- Rifâîler ve Bedevîler
+- Mevlevîler ve Bektaşîler
+= Bazı tarikatlarda rüyaya çok önem verilirken Nakşbendîler ve Melâmîler "esbâb-ı ilimden olmadığı" düşüncesiyle rüyaya pek itibar etmezler.
+? 11 | İçinde ehl-i beytten birinin bulunduğu silsileye ne ad verilir?
++ Silsiletü'z-zeheb
+- Silsilenâme
+- Hilâfet-i tâmme
+- İcâzetnâme
+= Tarikatların silsilelerini tesbit eden eserlere silsilenâme, ehl-i beytten birinin yer aldığı silsilelere silsiletü'z-zeheb (Altın Silsile) denir.
+? 11 | Şeyhin hayatıyla sınırlı olarak verilen ve şeyhin vefatıyla hükmü sona eren hilâfete ne denir?
++ Hilâfet-i nâkısa
+- Hilâfet-i tâmme
+- Velâyet-i âmme
+- Silsiletü'z-zeheb
+= Hilâfet-i nâkısa şeyhin hayatıyla sınırlıdır; hilâfet-i tâmme ise şeyhin vefatından sonra onun yerine geçmeye imkân sağlar.
+? 11 | Tevessülle ilgili ihtilaflı olan husus hangisidir?
++ Ölmüş kimseleri vesile edinmek
+- İbadet ve amellerle tevessül
+- Sâlih ve diri kişileri vesile edinmek
+- Tevessülde hedefin Allah'a yaklaşmak olması
+= Sâlih kişileri vesile edinmek genellikle kabul edilen görüştür; ihtilaflı olan ölmüş kimselerle tevessüldür. Sûfîler âhirete intikal etmiş enbiyâ, evliyâ ve sâlih ulemânın ruhâniyetine tevessülü kabul eder.
+? 11 | Râbıtanın basamakları ve karşılık gelen fenâ dereceleri hangisinde doğru eşleşmiştir?
++ Mutavassıtların râbıtası – fenâ fi'r-Rasûl
+- Mübtedîlerin râbıtası – fenâ fillâh
+- Müntehîlerin râbıtası – fenâ fi'ş-şeyh
+- Mutavassıtların râbıtası – fenâ fi'l-ihvân
+= Mübtedîlerin râbıtası fenâ fi'ş-şeyh, mutavassıtların râbıtası fenâ fi'r-Rasûl, müntehîlerin râbıtası (râbıta-i huzur) fenâ fillâhtır.
+? 11 | Sûfîlerin râbıtaya delil saydığı "ittiba" âyetinden çıkardıkları sonuç hangisidir?
++ Râbıta manevî rü'yetten başka bir şey değildir
+- Râbıta yalnız şeyhin huzurunda olur
+- Râbıta bir çeşit istimdaddır
+- Râbıta hakikî beraberliktir
+= İttiba rü'yet ile olur; görmenin maddîsi basarla, manevîsi basîret ve kalple olur. Râbıta manevî rü'yetten başka bir şey değildir.
+? 12 | Muhâsibî'ye göre şeriatın sınırları neyle belirlenmiştir?
++ Kitap, sünnet ve hidayet üzere olan imamların icmâı
+- Kitap, sünnet ve şeyhin icazeti
+- Akıl, keşf ve ilham
+- Kitap, kıyas ve örf
+= Muhâsibî'ye göre şeriatın sınırları Allah'ın Kitabı, Peygamber'in sünneti ve hidayet üzere olan imamların icmâ ettiği hususlarla ortaya konmuştur.
+? 12 | "Hesaba çekilmeden önce kendinizi hesaba çekin." sözü kime aittir?
++ Hz. Ömer
+- Hz. Ebû Bekir
+- Hz. Ali
+- İbn Mes'ûd
+= Muhâsibî her nefeste Allah'ı murakabe etmeyi öğütler ve Hz. Ömer'in bu sözünü nakleder.
+? 12 | Metne göre sabrın imandaki yeri neye benzetilmiştir?
++ Başın bedendeki yerine
+- Kalbin göğüsteki yerine
+- Kökün ağaçtaki yerine
+- Gözün yüzdeki yerine
+= Sabrın imandaki yeri başın bedendeki yeri gibidir; baş kesildiğinde beden tamamen yok olur.
+? 12 | İbn Mes'ûd'a göre "insanların en âbidi" olmanın yolu nedir?
++ Allah'ın farz kıldıklarını yerine getirmek
+- Allah'ın taksimine razı olmak
+- Haramlardan uzak durmak
+- Gece ibadetine devam etmek
+= Taksime razı olan en zengin, haramdan kaçınan en vera'lı, farzları eda eden en âbid olur.
+? 13 | Hadise göre arkadaşların en hayırlısı hangi vasıfları taşır?
++ Görülmesi Allah'ı, konuşması ilmi artıran, ameli âhireti hatırlatan
+- Zengin, cömert ve güler yüzlü olan
+- Çok ibadet eden ve az konuşan
+- Nesebi yüksek ve âlim olan
+= Peygamber Efendimiz'e en hayırlı arkadaş sorulunca "Görülmesi size Allah'ı hatırlatan, konuşması ilminizi artıran ve amelleri size âhireti hatırlatan kişidir." buyurmuştur.
+? 13 | Metne göre sıdk ve kizb nereye götürür?
++ Sıdk birre, birr Allah'ın rızasına; kizb fücûra, fücûr Allah'ın gazabına
+- Sıdk zenginliğe, kizb fakirliğe
+- Sıdk ilme, kizb cehalete
+- Sıdk sevgiye, kizb yalnızlığa
+= Doğruluk erdemli kişilik ve salih amele (birr), birr Allah'ın rızasına; yalan fücûra, fücûr Allah'ın gazabına götürür.
+? 13 | Ebû Ümâme'ye göre insanoğlu için mücahedesinden daha hayırlı olan nedir?
++ Rabbini hakkıyla akletmesi
+- Çokça oruç tutması
+- Malını infak etmesi
+- Uzlete çekilmesi
+= Ebû Ümâme: "Keşke insanoğlu Rabbini hakkıyla akledebilseydi. Bu onun için mücahedesinden daha hayırlı olurdu."
+? 14 | Muhâsibî'ye göre hakkı tespit etmekte güçlük çekilen meselede ilk başvurulacak ölçü nedir?
++ Kitap, sünnet ve sâlih edep kuralları
+- Dinine ve aklına güvenilen bir âlimin görüşü
+- Kalbe gelen ilk havâtır
+- Rüya
+= Mesele Kitap, sünnet ve sâlih edep kurallarına arzedilir; yine kapalı kalırsa dinine ve aklına güvenilen bir âlimin görüşü alınır.
+? 14 | Metne göre hasedin ilacı nedir?
++ Uzun emeli bırakmak (kasr-ı emel)
+- Davranışları iyiye yormak
+- Allah'ın azametini düşünmek
+- Halvete çekilmek
+= Sû-i zan hüsn-i te'vîl ile, hased uzun emeli bırakmakla, kibir Allah'ın azametini düşünmekle giderilir.
+? 14 | Muhâsibî'ye göre beraberinde üç özellik bulunmayan akıl "mekkâr"dır. Bu üç özellikten biri hangisi değildir?
++ Haşyet içinde amel etmek
+- İtaati masiyete tercih etmek
+- İlmi cehalete tercih etmek
+- Dini dünyaya tercih etmek
+= Haşyet içinde amel, ilmin üç alâmetinden biridir. Aklın alâmetleri itaati masiyete, ilmi cehalete, dini dünyaya tercih etmektir.
+? 14 | "Bildiğiyle amel edene Allah bilmediğinin ilmini verir." hadisine göre bunun alameti nedir?
++ İlmin Allah korkusuyla (işfâk) artması
+- Kerâmet göstermesi
+- Halk arasında şöhret bulması
+- Çok kitap yazması
+= Bunun alameti ilmin Allah korkusuyla artmasıdır; ilim arttıkça havf, amel arttıkça tevazu artar.
+? 15 | Muhâsibî'ye göre kalbe giren her belanın aslı nedir?
++ Fuzûl (boş ve gereksiz şeyler)
+- Fakirlik
+- Yalnızlık
+- Bilgisizlik
+= Muhâsibî tecrübesine dayanarak kalbe giren her belanın fuzûlden kaynaklandığını söyler; fuzûlün aslı bilgisizce dünyaya dalmak ve âhireti unutmaktır.
+? 15 | Metne göre fuzûlî konuşmak neye yol açar?
++ Abartılı söz ve bid'ata
+- Gaflet ve hayrete
+- Açgözlülüğe
+- İsraf ve fahre
+= Boş dinlemek gaflete, boş bakmak hayrete, boş konuşmak bid'at ve abartılı söze, fazla yemek açgözlülüğe, giyimde fazlalık kibre, meskende fazlalık israf ve fahre yol açar.
+? 15 | Muhâsibî'ye göre tevbenin sahih olması için gerekli dört şeyden biri hangisi değildir?
++ Kırk gün halvete girmek
+- Kalbin günaha dönme ısrarını çözmek
+- Pişmanlıkla istiğfar etmek
+- Kul haklarını iade etmek
+= Tevbenin dört şartı: kalbin günaha dönme ısrarını çözmek, nedametle istiğfar, hakları iade ve yedi azayı günahlardan korumak.
+? 15 | Metne göre dilden sonra kula en çok zarar veren organ hangisidir?
++ Kulak
+- Göz
+- El
+- Burun
+= Dilden sonra kula en fazla zararı dokunan organ kulaktır; çünkü kalbe en hızlı ulaşan elçidir ve fitneye düşme ihtimali yüksektir.
+? 16 | Metne göre istikametin aslı olan üç şey hangisidir?
++ Kitab'a uymak, sünnete uymak, cemaatten ayrılmamak
+- Zikir, fikir, şükür
+- Tevbe, sabır, rıza
+- Halvet, sohbet, râbıta
+= İstikamet üzere olmayı ve kalmayı sağlayan üç temel Kitap, sünnet ve cemaatten ayrılmamaktır.
+? 16 | Muhâsibî'ye göre kul için en güvenilir ve kurtuluşa en çabuk götüren yol hangisidir?
++ İlimle amel, havf ile korunmak ve Allah ile müstağni olmak
+- Halvet, açlık ve uykusuzluk
+- Çok ibadet ve çok sohbet
+- Kerâmet ve keşf talep etmek
+= Kul için en güvenilir yol ilmiyle âmil olmak, Allah korkusuyla korunmak ve "Allah bana yeter" düşüncesinde olmaktır.
+? 16 | Metne göre sû-i zan kapısı neyle kapatılır?
++ Sorguya çekilme korkusuyla
+- Kanaat ile
+- İnsanlardan ümidi kesmekle
+- Geniş te'vil ile
+= Sû-i zan kapısı sorgu korkusuyla kapatılır, hüsn-i zan kapısı geniş te'vil ile açılır; tamah kapısı ümit kesmekle kapatılır, zenginlik kapısı kanaatle açılır.
+? 16 | Muhâsibî hangi tutumu "dinin selamette kaldığı sürece" uygun görür, hangisinden ise kesinlikle sakındırır?
++ İnsanları idare etmeyi uygun görür, dalkavukluktan sakındırır
+- Dalkavukluğu uygun görür, idareden sakındırır
+- Tartışmayı uygun görür, susmaktan sakındırır
+- Çok yemini uygun görür, istişareden sakındırır
+= "Dinin selamette kaldığı sürece insanları idare et (müdârâ), ama kesinlikle riyakâr bir tutumla dalkavukluğa (müdâhene) kalkışma."
